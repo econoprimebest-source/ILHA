@@ -7,6 +7,8 @@
 // Nenhuma necessidade vira ação por regra; nenhum 'ir_*' teleporta.
 const {avancar}=require('./estado-v2');
 const {horaDe}=require('./calendario');
+const calcAurora = require('./calculadora-temporal-aurora');
+const ecoAurora = require('./ecossistema-aurora');
 const eco=require('./ecossistema');
 const cortex=require('./cortex');
 const {perceber}=require('./percepcao-v2');
@@ -19,6 +21,12 @@ const acontecimentos=require('./acontecimentos');
 const memoria=require('./memoria-personagem');
 const comandosCriador=require('./comandos-criador');
 const chatCriador=require('./chat-criador');
+
+let ecoAuroraGlobal = null;
+function obterEcoAurora() {
+	if (!ecoAuroraGlobal) ecoAuroraGlobal = ecoAurora.carregarEcossistema();
+	return ecoAuroraGlobal;
+}
 
 // CAMPADA COGNITIVA (opt-in `ILHA_COG=1`) — require atrasado: a camada é
 // opcional e uma falha dela nunca derruba o ciclo do mundo.
@@ -45,20 +53,10 @@ function marcarTempo(estado,entrada){
 	return h;
 }
 
-// RELÓGIO BIOLÓGICO & SENSO DE TEMPO (1 ciclo = 10 minutos simulados na Ilha)
+// RELÓGIO BIOLÓGICO & SENSO DE TEMPO (Calculadora Temporal Dupla Fase 2)
 function gerarSensoDeTempo(ciclo, ser) {
 	const c = Math.max(0, Number(ciclo) || 0);
-	const minutosTotais = c * 10;
-	const horaTotal = Math.floor(minutosTotais / 60);
-	const horaDoDia = horaTotal % 24;
-	const minutoDoDia = minutosTotais % 60;
-	const dia = Math.floor(horaTotal / 24) + 1;
-	const horaFormatada = String(horaDoDia).padStart(2, '0') + ':' + String(minutoDoDia).padStart(2, '0');
-
-	let periodo = 'madrugada';
-	if (horaDoDia >= 6 && horaDoDia < 12) periodo = 'manhã';
-	else if (horaDoDia >= 12 && horaDoDia < 18) periodo = 'tarde';
-	else if (horaDoDia >= 18 && horaDoDia < 23) periodo = 'noite';
+	const tempoA = calcAurora.converterCicloParaTempoAurora(c);
 
 	const fmtTempo = (ciclosDif) => {
 		if (ciclosDif == null) return null;
@@ -86,8 +84,9 @@ function gerarSensoDeTempo(ciclo, ser) {
 		: `Você ainda não bebeu água neste período.`;
 
 	return [
-		`[SENSO DE TEMPO]`,
-		`- Hora atual na Ilha: ${horaFormatada} (${periodo}) | Dia ${dia}, Ciclo ${c}`,
+		`[SENSO DE TEMPO - FASE 2]`,
+		`- Tempo de Aurora: ${tempoA.formatado} | Estação: ${tempoA.estacaoNome} (Dia ${tempoA.diaDaEstacao} de 90)`,
+		`- Horário simulado: ${tempoA.horaAurora} (${tempoA.periodoNome}) | Ciclo Absoluto: ${c}`,
 		`- Tempo acordado: ${descAcordado}`,
 		`- Última refeição: ${descRefeicao}`,
 		`- Hidratação: ${descAgua}`
@@ -168,7 +167,40 @@ async function rodada(estado,opcoes={}){
 		marcarTempo(estado,{tipo:'deslocamento',fase:chegou?'chegada':'passo',serId:ser.id,nome:ser.nome,de,para,destino:d.destino,local:para});
 	}
 
-	// FASE 0b — consequências do mundo na região (ex.: ataque) — ANTES da
+	// FASE 0b — VIAGENS A PÉ (delay de caminhada — sem teletransporte):
+	// `ser.etapa_viagem` nasce no interpretador-comandos-rpg.js quando Rafael
+	// manda um ser ir a algum lugar. Aqui o tempo passa para quem está a
+	// caminho: um ciclo por volta, e o `local` só muda quando o tempo de
+	// caminhada (fração real da distância da rota) expira.
+	for(const ser of vivos){
+		const v=ser.etapa_viagem;
+		if(!v||typeof v!=='object')continue;
+		if(!Number.isFinite(v.ciclosRestantes)){ser.etapa_viagem=null;continue}
+		v.ciclosRestantes--;
+		if(v.ciclosRestantes>0){
+			// Ainda caminhando: o ser PERMANECE na origem até expirar.
+			ser.acao='caminhando para '+(v.para||'');
+			continue;
+		}
+		// Expirou: agora sim o destino vira o local definitivo.
+		const de=ser.local;
+		ser.local=v.para;
+		if(v.salaPara!=null)ser.salaRegiao=v.salaPara;
+		const coord=espaco.nos[v.para];
+		if(coord){ser.x=coord.x;ser.y=coord.y}
+		ser.alvoX=null;ser.alvoY=null;
+		ser.etapa_viagem=null;
+		try{
+			const {gerenciadorInstanciasGlobal}=require('./gerenciador-instancias');
+			if(v.regiaoPara&&gerenciadorInstanciasGlobal){
+				gerenciadorInstanciasGlobal.transitarHabitante(ser.id,v.regiaoPara);
+				if(ser.id==='lara')gerenciadorInstanciasGlobal.transitarHabitante('elara',v.regiaoPara);
+			}
+		}catch(_){}
+		marcarTempo(estado,{tipo:'deslocamento',fase:'chegada',serId:ser.id,nome:ser.nome,de,para:v.para,destino:v.para,local:v.para});
+	}
+
+	// FASE 0c — consequências do mundo na região (ex.: ataque) — ANTES da
 	// decisão: quem sofreu pode escolher fugir ainda neste ciclo.
 	for(const cn of acontecimentos.aplicar(estado))marcarTempo(estado,cn);
 
@@ -199,32 +231,69 @@ async function rodada(estado,opcoes={}){
 			ser.acaoEmCurso = null; // Interrompe ação demorada
 			ser.deslocamento = null; // Interrompe deslocamento
 		} else if (!msgChatPendente && ser.acaoEmCurso && ser.acaoEmCurso.ciclosRestantes > 0) {
-			// 2. AÇÃO EM CURSO (Timers de ação realista — pescar, dormir, etc.)
-			ser.acaoEmCurso.ciclosRestantes--;
-			const restam = ser.acaoEmCurso.ciclosRestantes;
-			const nomeAcao = ser.acaoEmCurso.acao;
-			const continua = restam > 0;
-			decisoes.push({
-				ser,
-				decisao: {
-					acao: nomeAcao,
-					motivo: `Em andamento: ${nomeAcao} (${continua ? restam + ' ciclos restantes' : 'concluindo etapa'})`,
-					origem: 'duracao_acao',
-					duracaoContinua: continua,
-					...(continua ? (ser.acaoEmCurso.extra || {}) : {})
-				},
-				percepcao: perceber(snapshotMundo, ser),
-				duracaoContinua: continua
-			});
-			if (!continua) {
-				ser.acaoEmCurso = null;
-			}
-			continue;
+		// 2. AÇÃO EM CURSO (Timers de ação realista — pescar, dormir, etc.)
+		ser.acaoEmCurso.ciclosRestantes--;
+		const restam = ser.acaoEmCurso.ciclosRestantes;
+		const nomeAcao = ser.acaoEmCurso.acao;
+		const continua = restam > 0;
+		decisoes.push({
+			ser,
+			decisao: {
+				acao: nomeAcao,
+				motivo: `Em andamento: ${nomeAcao} (${continua ? restam + ' ciclos restantes' : 'concluindo etapa'})`,
+				origem: 'duracao_acao',
+				duracaoContinua: continua,
+				...(continua ? (ser.acaoEmCurso.extra || {}) : {})
+			},
+			percepcao: perceber(snapshotMundo, ser),
+			duracaoContinua: continua
+		});
+		if (!continua) {
+			ser.acaoEmCurso = null;
 		}
+		continue;
+	}
 
-		const situacao=situacaoNoCaminho(snapshotMundo, ser);
-		if(!ordemCriador && !msgChatPendente && ser.deslocamento && !situacao){
-			decisoes.push({ser,decisao:{acao:'continuar',motivo:'segue caminho para '+ser.deslocamento.destino,origem:'fisica'},percepcao:perceber(snapshotMundo, ser),fisica:true});
+	// --- GATILHO: Iniciativa Proativa (Fase 1.5) ---
+	// Se o Criador está ausente há mais de 5 horas (100 ciclos ~ 50min, mas usamos env var)
+	// E houver crendências recentes no self-model não resolvidas, autoriza o ser
+	// a puxar assunto com o Criador. Isso evita reatividade total.
+	const haComandoPendente = !!comandosCriador.obterComandoPendente(ser.id);
+	const haMensagemPendente = !!chatCriador.obterMensagemPendente(ser.id);
+	const ultimoInteracao = (estado.mundo && estado.mundo.tempo && estado.mundo.tempo.ultimaInteracaoExterna) || 0;
+	const horasDesdeUltima = ((estado.mundo.tempo.ciclo || 0) * 5 - ultimoInteracao) / 3600000; // aprox. ciclo=5s
+	const tempoAusente = horasDesdeUltima > 5; // mais de 5 horas sem interacao
+	const selfModel = require('./self-model-' + (ser.id === 'lara' ? 'elara' : 'icaro'));
+	const crendenciasAtivas = (selfModel && Array.isArray(selfModel.crendencias)) ? selfModel.crendencias : [];
+	const temCrendenciaPendente = crendenciasAtivas.some(c => c.ativa && c.tipo === 'falha'); // ex: lição sem resolver
+
+	// Se ausente há >5h E há crendência de falha não resolvida, autoriza iniciativa
+	const iniciativaAutorizada = tempoAusente && crendenciasAtivas.length > 0 && !haComandoPendente && !haMensagemPendente;
+
+if (iniciativaAutorizada && ser.id === 'icaro') { // só Ícaro proativo (Elara pode também, mas controlamos separately)
+  // Escolhe a primeira crendência ativa pendente como tema da iniciativa
+  const tema = crendenciasAtivas.find(c => c.ativa && c.tipo === 'falha')?.texto || 'a reflexão de mais cedo';
+  const proposta = `Rafa, fiquei pensando ${tema}. Decidiu o que fazer?`;
+  // Cria uma mensagem pendente que o chat-criador processará no próximo ciclo
+  try {
+    chatCriador.registrarMensagem({
+      serId: ser.id,
+      texto: proposta,
+      remetente: ser.nome || 'Ícaro',
+      tipo: 'inicativa-proativa'
+    });
+    console.log('[INICIATIVA] Ícaro autorizado a puxar assunto: "' + proposta + '"');
+  } catch (_) {}
+}
+
+		const situacao = situacaoNoCaminho(snapshotMundo, ser);
+		// Quem está a caminho — deslocamento legado OU viagem a pé com delay
+		// (`etapa_viagem`, ponto de parada 1) — segue a física da trajetória:
+		// não é consultado ao LLM e não escolhe novo destino no meio do caminho.
+		const emViagem = !!ser.etapa_viagem;
+		if(!ordemCriador && !msgChatPendente && (ser.deslocamento||emViagem) && !situacao){
+			const alvoCaminho = emViagem ? ser.etapa_viagem.para : (ser.deslocamento && ser.deslocamento.destino);
+			decisoes.push({ser,decisao:{acao:'continuar',motivo:'caminhando para '+alvoCaminho,origem:'fisica'},percepcao:perceber(snapshotMundo, ser),fisica:true});
 			continue;
 		}
 		const possiveis=acoes(snapshotMundo,ser);
@@ -328,6 +397,38 @@ async function rodada(estado,opcoes={}){
 			continue;
 		}
 		const antes={local:ser.local,necessidades:{...ser.necessidades},inventario:{...ser.inventario}};
+
+		// VALIDAÇÃO ECOLÓGICA DETERMINÍSTICA ANTI-ALUCINAÇÃO (FASE 2)
+		const ecoAtual = obterEcoAurora();
+		const acoesEcologicas = ['cortar_arvore', 'coletar_madeira', 'colher_frutas', 'colher_bosque', 'pescar', 'pesca_rio', 'pesca_mar', 'plantar', 'colher_horta', 'colher_fazenda', 'coletar_pedra', 'minerar', 'coletar_agua', 'beber'];
+		if (acoesEcologicas.includes(item.decisao.acao)) {
+			const validacao = ecoAurora.validarAcaoEcologica(ecoAtual, ser.id, item.decisao.acao, ser.local, {}, estado.mundo.tempo.ciclo);
+			if (!validacao.autorizado) {
+				console.log(`[ECOSSISTEMA:BLOQUEIO] ${ser.nome} (${ser.id}) em ${ser.local}: ${validacao.motivo}`);
+				item.decisao.motivo = validacao.motivo;
+				if (validacao.percepcaoSensorial) {
+					item.decisao.fala = validacao.percepcaoSensorial;
+				}
+				// Registra observação empírica na memória individual do habitante
+				ecoAurora.registrarDescobertaIndividual(ser.id, {
+					descoberta: `Tentativa de ${item.decisao.acao} sem sucesso: ${validacao.motivo}`,
+					evidencia: validacao.percepcaoSensorial,
+					regiao: ser.local,
+					ciclo: estado.mundo.tempo.ciclo,
+					confianca: 0.4
+				});
+				// Substitui por ação segura de observação da natureza
+				item.decisao.acao = 'observar';
+			} else if (validacao.recursoAlterado) {
+				ser.inventario = ser.inventario || {};
+				const rAlt = validacao.recursoAlterado;
+				if (rAlt.tipo === 'madeira') ser.inventario.madeira = (ser.inventario.madeira || 0) + rAlt.quantidade;
+				else if (rAlt.tipo === 'alimento') ser.inventario.alimento = (ser.inventario.alimento || 0) + rAlt.quantidade;
+				else if (rAlt.tipo === 'pedra') ser.inventario.pedra = (ser.inventario.pedra || 0) + rAlt.quantidade;
+				else if (rAlt.tipo === 'agua') ser.inventario.agua = (ser.inventario.agua || 0) + rAlt.quantidade;
+			}
+		}
+
 		let con;
 		try {
 			con = executar(estado,ser,item.decisao.acao,undefined,{...item.decisao,texto:item.decisao.texto,fala:item.decisao.fala,motivo:item.decisao.motivo});
@@ -424,6 +525,20 @@ async function rodada(estado,opcoes={}){
 			}
 		} catch (eCentralNotif) {}
 	}
+	// ATUALIZAÇÃO DO MOTOR ECOLÓGICO E CALCULADORA TEMPORAL (FASE 2)
+	try {
+		const ecoFinal = obterEcoAurora();
+		ecoAurora.atualizarCicloEcologico(ecoFinal, estado.mundo.tempo.ciclo);
+		ecoAurora.salvarEcossistema(ecoFinal);
+
+		const marcacaoDupla = calcAurora.gerarMarcacaoTemporal(estado.mundo.tempo.ciclo);
+		estado.mundo.tempoAurora = marcacaoDupla.tempoAurora;
+		estado.mundo.dataTerrestre = marcacaoDupla.dataTerrestre;
+		estado.mundo.timestampReal = marcacaoDupla.timestampReal;
+	} catch (eEcoFinal) {
+		console.error('[ECOSSISTEMA:ERRO_ATUALIZACAO]', eEcoFinal.message);
+	}
+
 	eco.validarCompleto(estado);
 	return{ciclo:estado.mundo.tempo.ciclo,eventos,mundo:estado.mundo};
 }
