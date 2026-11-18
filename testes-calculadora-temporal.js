@@ -98,13 +98,15 @@ console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DA CALCULADORA TEMPORAL DUPL
   console.log('  -> Marcação dupla gerada com paridade e formato canônico.');
 }
 
-// 5. Teste de Consulta Histórica (3 Cenários)
+// 5. Teste de Consulta Histórica (Cenários Corrigidos Fase 2.1)
 {
-  console.log('5. Testando consulta histórica honesta...');
+  console.log('5. Testando consulta histórica honesta (Fase 2.1)...');
   
-  // Cenário A: Ciclos confirmados no dia
+  // Cenário A: Ciclos confirmados no dia com deduplicação e imunidade a probe com ciclo 0
   const registrosSimulados = [
+    { dataTerrestre: '2026-11-18', cicloAbsoluto: 0, ser: 'icaro', acao: '', local: 'ilha' }, // probe ignorado
     { dataTerrestre: '2026-11-18', cicloAbsoluto: 100, ser: 'joao', acao: 'pescar', local: 'rio' },
+    { dataTerrestre: '2026-11-18', cicloAbsoluto: 100, ser: 'maria', acao: 'colher_horta', local: 'fazenda' }, // mesmo ciclo, outro ser
     { dataTerrestre: '2026-11-18', cicloAbsoluto: 105, ser: 'maria', acao: 'plantar_milho', local: 'fazenda' },
     { dataTerrestre: '2026-11-18', cicloAbsoluto: 110, ser: 'icaro', acao: 'coletar_madeira', local: 'floresta' }
   ];
@@ -113,9 +115,12 @@ console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DA CALCULADORA TEMPORAL DUPL
     dataAlvo: '2026-11-18'
   });
   assert.strictEqual(respA.status, 'CICLOS_CONFIRMADOS');
-  assert.strictEqual(respA.ciclosExecutados, 11); // 110 - 100 + 1 = 11 ciclos
+  // 3 ciclos únicos: 100, 105, 110 (probe 0 ignorado e ciclo 100 deduplicado entre joão e maria)
+  assert.strictEqual(respA.ciclosExecutados, 3);
+  assert.strictEqual(respA.cicloAbsolutoInicio, 100);
+  assert.strictEqual(respA.cicloAbsolutoFim, 110);
   assert(respA.acontecimentos.length >= 3);
-  console.log('  -> Cenário A (confirmados):', respA.respostaHonesta);
+  console.log('  -> Cenário A (confirmados com imunidade a probe zero):', respA.respostaHonesta);
 
   // Cenário B: Ilha comprovadamente pausada
   const respB = calc.consultarHistoricoTemporal({
@@ -137,6 +142,36 @@ console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DA CALCULADORA TEMPORAL DUPL
   assert.strictEqual(respC.status, 'DADOS_INSUFICIENTES');
   assert(respC.respostaHonesta.includes('insuficientes'));
   console.log('  -> Cenário C (dados insuficientes):', respC.respostaHonesta);
+
+  // Cenário D: Consulta por intervalo de horas
+  const agoraSimulado = new Date('2026-11-18T16:00:00-03:00');
+  const registrosHoras = [
+    { timestampReal: '2026-11-18T15:30:00-03:00', cicloAbsoluto: 500, ser: 'elara', acao: 'conviver' },
+    { timestampReal: '2026-11-18T12:00:00-03:00', cicloAbsoluto: 450, ser: 'icaro', acao: 'observar' },
+    { timestampReal: '2026-11-18T08:00:00-03:00', cicloAbsoluto: 400, ser: 'joao', acao: 'andar' }
+  ];
+  const respD = calc.consultarHistoricoTemporal({
+    registros: registrosHoras,
+    intervaloHoras: 5,
+    agora: agoraSimulado
+  });
+  assert.strictEqual(respD.status, 'CICLOS_CONFIRMADOS');
+  // Últimas 5 horas a partir das 16:00 cobrem de 11:00 às 16:00 (portanto 15:30 e 12:00, 2 ciclos únicos)
+  assert.strictEqual(respD.ciclosExecutados, 2);
+  assert.strictEqual(respD.cicloAbsolutoInicio, 450);
+  assert.strictEqual(respD.cicloAbsolutoFim, 500);
+  console.log('  -> Cenário D (intervalo de horas):', respD.respostaHonesta);
+}
+
+// 6. Teste de Conformidade de Fuso Horário UTC-3
+{
+  console.log('6. Testando conformidade de fuso horário UTC-3...');
+  // Data UTC em 2026-11-18T01:30:00Z corresponde a 2026-11-17T22:30:00-03:00 (dia 17 no Brasil!)
+  const dUtc = new Date('2026-11-18T01:30:00.000Z');
+  const f = calc.formatarDataUtc3(dUtc);
+  assert.strictEqual(f.data, '2026-11-17', 'Falha no fuso UTC-3: noite de 17/11 não pode virar 18/11');
+  assert(f.timestamp.includes('22:30:00-03:00'), 'Falha na hora em UTC-3');
+  console.log('  -> Fuso horário UTC-3 validado rigorosamente (virada correta às 00:00 locais).');
 }
 
 console.log('✅ TODOS OS TESTES DA CALCULADORA TEMPORAL APROVADOS COM SUCESSO!');

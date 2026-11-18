@@ -175,6 +175,30 @@ function calcularEquivalenciaTerrestre(ciclos) {
 }
 
 /**
+ * Auxiliar para formatar data e timestamp estritamente no fuso oficial UTC-3 (Horário de Brasília/Bahia).
+ * @param {Date|string|number} dInput 
+ * @returns {{ data: string, timestamp: string, msUtc3: number }}
+ */
+function formatarDataUtc3(dInput) {
+  const d = dInput instanceof Date ? dInput : new Date(dInput || Date.now());
+  const utcMs = d.getTime();
+  // Offset UTC-3 = -3 * 3600 * 1000 ms
+  const brMs = utcMs - (3 * 3600000);
+  const brDate = new Date(brMs);
+  const ano = brDate.getUTCFullYear();
+  const mes = String(brDate.getUTCMonth() + 1).padStart(2, '0');
+  const dia = String(brDate.getUTCDate()).padStart(2, '0');
+  const hora = String(brDate.getUTCHours()).padStart(2, '0');
+  const min = String(brDate.getUTCMinutes()).padStart(2, '0');
+  const seg = String(brDate.getUTCSeconds()).padStart(2, '0');
+  return {
+    data: `${ano}-${mes}-${dia}`,
+    timestamp: `${ano}-${mes}-${dia}T${hora}:${min}:${seg}-03:00`,
+    msUtc3: brMs
+  };
+}
+
+/**
  * Produz a marcação temporal dupla padrão para novos registros de vivências e diários.
  * @param {number} cicloAbsoluto Ciclo do mundo
  * @param {Date|string|number} [dataReal] Data/hora terrestre (padrão: agora)
@@ -182,30 +206,12 @@ function calcularEquivalenciaTerrestre(ciclos) {
  * @returns {object} Objeto com marcação temporal dupla
  */
 function gerarMarcacaoTemporal(cicloAbsoluto, dataReal = new Date(), origem = 'ciclo_confirmado') {
-  const d = dataReal instanceof Date ? dataReal : new Date(dataReal || Date.now());
-  
-  // Formatador fuso America/Bahia (UTC-3)
-  let dataTerrestre = '';
-  let timestampReal = '';
-  try {
-    const anoT = d.getFullYear();
-    const mesT = String(d.getMonth() + 1).padStart(2, '0');
-    const diaT = String(d.getDate()).padStart(2, '0');
-    const horaT = String(d.getHours()).padStart(2, '0');
-    const minT = String(d.getMinutes()).padStart(2, '0');
-    const segT = String(d.getSeconds()).padStart(2, '0');
-    dataTerrestre = `${anoT}-${mesT}-${diaT}`;
-    timestampReal = `${dataTerrestre}T${horaT}:${minT}:${segT}-03:00`;
-  } catch (_) {
-    dataTerrestre = d.toISOString().split('T')[0];
-    timestampReal = d.toISOString();
-  }
-
+  const fUtc3 = formatarDataUtc3(dataReal);
   const tempoAurora = converterCicloParaTempoAurora(cicloAbsoluto);
 
   return {
-    dataTerrestre,
-    timestampReal,
+    dataTerrestre: fUtc3.data,
+    timestampReal: fUtc3.timestamp,
     cicloAbsoluto: tempoAurora.cicloAbsoluto,
     tempoAurora: {
       cicloAbsoluto: tempoAurora.cicloAbsoluto,
@@ -226,7 +232,13 @@ function gerarMarcacaoTemporal(cicloAbsoluto, dataReal = new Date(), origem = 'c
  * Consulta o histórico temporal de vivências para responder com honestidade matemática
  * perguntas de Rafael sobre "ontem", datas específicas ou intervalos de tempo.
  * 
- * Regra de Ouro: Não inventar certezas a partir da ausência de dados.
+ * Regra de Ouro:
+ * 1. Não inventar certezas a partir da ausência de dados.
+ * 2. Distinguir com clareza matemática:
+ *    - Ciclos executados no intervalo (contagem única de ciclos rodados no período).
+ *    - Ciclo absoluto de início e de fim (faixa do contador global da Ilha).
+ *    - Tempo acumulado de Aurora vivido naquele intervalo.
+ *    - Ignorar probes com ciclo 0 ou registros corrompidos.
  * 
  * @param {object} params
  * @param {Array<object>} params.registros Lista de registros históricos (JSONL parseado)
@@ -246,37 +258,54 @@ function consultarHistoricoTemporal({
   statusPausadoComprovado = false
 }) {
   const lista = Array.isArray(registros) ? registros : [];
+  const agoraUtc3 = formatarDataUtc3(agora);
 
   // Determina a data alvo caso 'ehOntem' seja verdadeiro
   let dataFiltro = dataAlvo;
   if (ehOntem) {
     const ontemData = new Date(agora.getTime() - 24 * 3600 * 1000);
-    const y = ontemData.getFullYear();
-    const m = String(ontemData.getMonth() + 1).padStart(2, '0');
-    const d = String(ontemData.getDate()).padStart(2, '0');
-    dataFiltro = `${y}-${m}-${d}`;
+    dataFiltro = formatarDataUtc3(ontemData).data;
   }
 
-  // Filtra registros que coincidem com a data terrestre
-  const registrosFiltrados = dataFiltro
-    ? lista.filter(r => {
-        if (!r) return false;
-        if (r.dataTerrestre === dataFiltro) return true;
-        if (r.timestampReal && r.timestampReal.startsWith(dataFiltro)) return true;
-        if (r.timestamp && String(r.timestamp).startsWith(dataFiltro)) return true;
-        return false;
-      })
-    : lista;
+  // Filtragem estrita dos registros
+  let registrosFiltrados = lista;
+
+  if (Number.isFinite(intervaloHoras) && intervaloHoras > 0) {
+    const limiteMs = agora.getTime() - (intervaloHoras * 3600 * 1000);
+    registrosFiltrados = lista.filter(r => {
+      if (!r) return false;
+      const t = r.timestampReal || r.timestamp;
+      if (!t) return false;
+      const ms = new Date(t).getTime();
+      return Number.isFinite(ms) && ms >= limiteMs && ms <= agora.getTime();
+    });
+  } else if (dataFiltro) {
+    registrosFiltrados = lista.filter(r => {
+      if (!r) return false;
+      if (r.dataTerrestre === dataFiltro) return true;
+      const t = r.timestampReal || r.timestamp;
+      if (t) {
+        // Checagem pelo fuso UTC-3 do registro
+        const f = formatarDataUtc3(t);
+        if (f.data === dataFiltro) return true;
+        if (String(t).startsWith(dataFiltro)) return true;
+      }
+      return false;
+    });
+  }
+
+  // Extrai apenas ciclos válidos (> 0), eliminando duplicatas do mesmo ciclo rodado por múltiplos habitantes
+  const ciclosValidos = registrosFiltrados
+    .map(r => Number(r.cicloAbsoluto ?? r.ciclo ?? -1))
+    .filter(c => Number.isFinite(c) && c > 0);
+
+  const ciclosUnicosArray = Array.from(new Set(ciclosValidos)).sort((a, b) => a - b);
 
   // Caso 1: Temos ciclos confirmados registrados para o período
-  if (registrosFiltrados.length > 0) {
-    const ciclosPresentes = registrosFiltrados
-      .map(r => Number(r.cicloAbsoluto ?? r.ciclo ?? 0))
-      .filter(n => Number.isFinite(n) && n >= 0);
-    
-    const minCiclo = ciclosPresentes.length ? Math.min(...ciclosPresentes) : 0;
-    const maxCiclo = ciclosPresentes.length ? Math.max(...ciclosPresentes) : 0;
-    const totalCiclosExecutados = maxCiclo >= minCiclo ? (maxCiclo - minCiclo + 1) : registrosFiltrados.length;
+  if (ciclosUnicosArray.length > 0) {
+    const totalCiclosExecutados = ciclosUnicosArray.length;
+    const minCiclo = ciclosUnicosArray[0];
+    const maxCiclo = ciclosUnicosArray[ciclosUnicosArray.length - 1];
     
     const equiv = calcularEquivalenciaTerrestre(totalCiclosExecutados);
     const primeiro = converterCicloParaTempoAurora(minCiclo);
@@ -285,7 +314,7 @@ function consultarHistoricoTemporal({
     // Amostra de acontecimentos reais
     const acontecimentosReais = registrosFiltrados
       .map(r => {
-        const ser = r.nome || r.serId || 'habitante';
+        const ser = r.nome || r.serId || r.ser || 'habitante';
         const acao = r.acao || (r.decisao && r.decisao.acao) || '';
         const local = r.local || (r.decisao && r.decisao.local) || '';
         const fala = r.fala || (r.decisao && r.decisao.fala) || '';
@@ -294,38 +323,56 @@ function consultarHistoricoTemporal({
       .filter(a => a.acao || a.fala)
       .slice(0, 10);
 
+    const descPeriodo = dataFiltro || (intervaloHoras ? `últimas ${intervaloHoras} horas` : 'período consultado');
+
     return {
       status: 'CICLOS_CONFIRMADOS',
-      dataConsultada: dataFiltro || 'periodo_recente',
+      dataConsultada: descPeriodo,
       ciclosExecutados: totalCiclosExecutados,
+      faixaCiclos: { inicio: minCiclo, fim: maxCiclo },
+      cicloAbsolutoInicio: minCiclo,
+      cicloAbsolutoFim: maxCiclo,
       equivalencia: equiv,
       tempoAuroraInicio: primeiro.formatado,
       tempoAuroraFim: ultimo.formatado,
+      tempoAuroraAcumulado: {
+        dias: equiv.aurora.dias,
+        meses: equiv.aurora.meses,
+        anos: equiv.aurora.anos
+      },
       acontecimentos: acontecimentosReais,
-      respostaHonesta: `Em ${dataFiltro || 'naquele período'}, foram confirmados e executados ${totalCiclosExecutados} ciclos na Ilha Aurora (equivalentes a ${equiv.aurora.dias} dias de Aurora, do ${primeiro.formatado} ao ${ultimo.formatado}). Acontecimentos foram registrados com sucesso.`
+      respostaHonesta: `Em ${descPeriodo}, foram confirmados e executados ${totalCiclosExecutados} ciclos na Ilha Aurora (do ciclo ${minCiclo} ao ${maxCiclo}, alcançando o ${ultimo.formatado}). O tempo acumulado vivido equivale a ${equiv.aurora.dias} dias de Aurora (${equiv.terrestre.horas}h de execução contínua).`
     };
   }
 
   // Caso 2: Comprovação explícita de que a Ilha esteve em pausa
   if (statusPausadoComprovado) {
+    const descPeriodo = dataFiltro || (intervaloHoras ? `últimas ${intervaloHoras} horas` : 'período consultado');
     return {
       status: 'ILHA_PAUSADA_COMPROVADA',
-      dataConsultada: dataFiltro || 'periodo_recente',
+      dataConsultada: descPeriodo,
       ciclosExecutados: 0,
+      faixaCiclos: null,
+      cicloAbsolutoInicio: null,
+      cicloAbsolutoFim: null,
       equivalencia: calcularEquivalenciaTerrestre(0),
       acontecimentos: [],
-      respostaHonesta: `A Ilha Aurora permaneceu oficialmente pausada/desligada em ${dataFiltro || 'naquele intervalo'}. Nenhum ciclo de simulação foi executado e nenhum habitante viveu experiências ou esteve na Ilha naquele período.`
+      respostaHonesta: `A Ilha Aurora permaneceu oficialmente pausada/desligada em ${descPeriodo}. Nenhum ciclo de simulação foi executado e nenhum habitante viveu experiências ou esteve na Ilha naquele período.`
     };
   }
 
   // Caso 3: Ausência de registros sem comprovação definitiva de pausa
+  const descPeriodo = dataFiltro || (intervaloHoras ? `últimas ${intervaloHoras} horas` : 'período consultado');
   return {
     status: 'DADOS_INSUFICIENTES',
-    dataConsultada: dataFiltro || 'periodo_recente',
+    dataConsultada: descPeriodo,
     ciclosExecutados: 0,
+    faixaCiclos: null,
+    cicloAbsolutoInicio: null,
+    cicloAbsolutoFim: null,
     equivalencia: calcularEquivalenciaTerrestre(0),
     acontecimentos: [],
-    respostaHonesta: `Não foram encontrados registros para ${dataFiltro || 'o período consultado'}. Não é possível confirmar se a Ilha estava ativa ou desligada; os dados históricos são insuficientes para atestar com certeza o estado daquele intervalo.`
+    respostaHonesta: `Não foram encontrados registros para ${descPeriodo}. Não é possível confirmar se a Ilha estava ativa ou desligada; os dados históricos são insuficientes para atestar com certeza o estado daquele intervalo.`
   };
 }
 
@@ -339,5 +386,6 @@ module.exports = {
   converterTempoAuroraParaCiclo,
   calcularEquivalenciaTerrestre,
   gerarMarcacaoTemporal,
-  consultarHistoricoTemporal
+  consultarHistoricoTemporal,
+  formatarDataUtc3
 };

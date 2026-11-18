@@ -6,9 +6,9 @@ const ecoMotor = require('./ecossistema-aurora');
 
 console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DO MOTOR ECOLÓGICO DE AURORA...');
 
-// 1. Teste de Corte de Árvore, Esgotamento e Regeneração Gradual
+// 1. Teste de Ciclo de Vida das Árvores, Toco Cortado Inerte e Plantio (Fase 2.1)
 {
-  console.log('1. Testando corte de árvore, esgotamento e regeneração...');
+  console.log('1. Testando ciclo de vida das árvores, toco cortado inerte e plantio (Fase 2.1)...');
   const eco = ecoMotor.criarEstadoEcologicoInicial();
 
   // Corte 1: Deve autorizar corte de árvore apta (estágio 6)
@@ -17,30 +17,57 @@ console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DO MOTOR ECOLÓGICO DE AUROR
   assert.strictEqual(corte1.recursoAlterado.tipo, 'madeira');
   assert.strictEqual(corte1.recursoAlterado.quantidade, 8, 'Árvore estágio 6 deve fornecer 8 madeiras');
 
+  const toco = eco.floresta.arvores.find(a => a.id === corte1.recursoAlterado.arvoreId);
+  assert.strictEqual(toco.estagio, 0, 'Árvore cortada deve ir para estágio 0 (toco/cepa)');
+  assert.strictEqual(toco.status, 'cortada', 'Status deve ser cortada');
+  assert.strictEqual(toco.madeiraDisponivel, 0, 'Madeira deve ser zero');
+  assert.strictEqual(toco.cicloCorte, 10, 'Ciclo de corte deve estar gravado no histórico');
+
   // Corte 2: Encontra arv_floresta_02 (estágio 5, fornece 4 madeiras)
   const corte2 = ecoMotor.validarAcaoEcologica(eco, 'icaro', 'cortar_arvore', 'floresta', {}, 11);
   assert.strictEqual(corte2.autorizado, true);
   assert.strictEqual(corte2.recursoAlterado.quantidade, 4, 'Árvore estágio 5 deve fornecer 4 madeiras');
 
-  // Corte 3: Encontra arv_floresta_04 (estágio 6, fornece 8 madeiras)
+  // Corte 3: Encontra arv_floresta_03 (estágio 4, fornece 2 madeiras)
   const corte3 = ecoMotor.validarAcaoEcologica(eco, 'icaro', 'cortar_arvore', 'floresta', {}, 12);
   assert.strictEqual(corte3.autorizado, true);
-  assert.strictEqual(corte3.recursoAlterado.quantidade, 8, 'Árvore estágio 6 deve fornecer 8 madeiras');
+  assert.strictEqual(corte3.recursoAlterado.quantidade, 2, 'Árvore estágio 4 deve fornecer 2 madeiras');
 
-  // Agora não há mais árvores no estágio >= 5 na floresta. Próximo corte deve ser BLOQUEADO!
-  const corteBloqueado = ecoMotor.validarAcaoEcologica(eco, 'icaro', 'cortar_arvore', 'floresta', {}, 13);
+  // Corte 4: Encontra arv_floresta_04 (estágio 6, fornece 8 madeiras)
+  const corte4 = ecoMotor.validarAcaoEcologica(eco, 'icaro', 'cortar_arvore', 'floresta', {}, 13);
+  assert.strictEqual(corte4.autorizado, true);
+
+  // Agora restam apenas árvores jovens (estágios 2 e 3) e tocos (estágio 0). Próximo corte deve ser BLOQUEADO!
+  const corteBloqueado = ecoMotor.validarAcaoEcologica(eco, 'icaro', 'cortar_arvore', 'floresta', {}, 14);
   assert.strictEqual(corteBloqueado.autorizado, false, 'Corte deve ser bloqueado por esgotamento de árvores aptas');
   assert(corteBloqueado.motivo.includes('Não há árvores aptas'), 'Motivo deve ser claro e factual');
   console.log('  -> Bloqueio anti-alucinação de corte comprovado com sucesso:', corteBloqueado.motivo);
 
-  // Simula regeneração por 12 ciclos
-  for (let c = 14; c <= 26; c++) {
+  // Passam 50 ciclos: comprova que os tocos NÃO evoluem nem voltam a ser mudas
+  for (let c = 15; c <= 65; c++) {
     ecoMotor.atualizarCicloEcologico(eco, c);
   }
-  // Árvores que estavam no estágio 1 devem ter avançado para estágio 2
-  const arvoresRebrotadas = eco.floresta.arvores.filter(a => a.estagio > 1);
-  assert(arvoresRebrotadas.length > 0, 'Árvores devem ter regenerado ciclos gradualmente');
-  console.log('  -> Regeneração biológica gradual por ciclos comprovada.');
+  assert.strictEqual(toco.estagio, 0, 'Toco cortado NÃO pode voltar a ser muda por decurso de tempo');
+  assert.strictEqual(toco.status, 'cortada', 'Status deve permanecer cortada');
+  console.log('  -> Toco cortado inerte comprovado: histórico preservado sem virar muda espúria.');
+
+  // Plantio de novo indivíduo: Maria planta uma nova muda na clareira
+  const plantio = ecoMotor.validarAcaoEcologica(eco, 'maria', 'plantar_arvore', 'floresta', { especie: 'ipe_nobre' }, 66);
+  assert.strictEqual(plantio.autorizado, true, 'Plantio deve ser autorizado em área de floresta');
+  const novaMudaId = plantio.recursoAlterado.arvoreId;
+  assert(novaMudaId !== toco.id, 'Nova muda deve ter identificador único próprio');
+  const novaMuda = eco.floresta.arvores.find(a => a.id === novaMudaId);
+  assert(novaMuda, 'Nova muda deve constar na lista da floresta');
+  assert.strictEqual(novaMuda.estagio, 1, 'Nova muda deve iniciar no estágio 1');
+  assert.strictEqual(novaMuda.status, 'viva');
+  console.log('  -> Plantio de nova muda comprovado com ID único:', novaMudaId);
+
+  // A nova muda evolui com ciclos de crescimento
+  for (let c = 67; c <= 86; c++) {
+    ecoMotor.atualizarCicloEcologico(eco, c);
+  }
+  assert(novaMuda.estagio > 1, 'Nova muda plantada deve evoluir para jovem com os ciclos');
+  console.log('  -> Evolução biológica da nova muda comprovada para estágio:', novaMuda.estagio);
 }
 
 // 2. Teste de Produção Finita de Frutas, Colheita e Esgotamento

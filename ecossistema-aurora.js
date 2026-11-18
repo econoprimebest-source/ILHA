@@ -21,15 +21,31 @@ const calculadora = require('./calculadora-temporal-aurora');
 const ARQ_ECOSSISTEMA = path.join(__dirname, 'ecossistema-aurora.json');
 const ARQ_ECOSSISTEMA_TMP = path.join(__dirname, 'ecossistema-aurora.tmp');
 
-// Estágios Biológicos Oficiais das Árvores (1 a 6)
+// Estágios Biológicos Oficiais das Árvores (0 a 6 - Fase 2.1)
 const ESTAGIOS_ARVORE = {
-  1: { nivel: 1, id: 'solo_preparado', nome: 'Solo Preparado / Toco', madeira: 0, ciclosParaEvoluir: 12 },
-  2: { nivel: 2, id: 'muda', nome: 'Muda Pequena', madeira: 0, ciclosParaEvoluir: 18 },
-  3: { nivel: 3, id: 'jovem', nome: 'Árvore Jovem', madeira: 1, ciclosParaEvoluir: 24 },
-  4: { nivel: 4, id: 'crescimento', nome: 'Em Crescimento', madeira: 2, ciclosParaEvoluir: 30 },
-  5: { nivel: 5, id: 'adulta', nome: 'Árvore Adulta', madeira: 4, ciclosParaEvoluir: 36 },
-  6: { nivel: 6, id: 'apta_exploracao', nome: 'Apta para Exploração', madeira: 8, ciclosParaEvoluir: null }
+  0: { nivel: 0, id: 'toco_cortado', nome: 'Toco / Cepa Cortada', madeira: 0, ciclosParaEvoluir: null, cortada: true },
+  1: { nivel: 1, id: 'muda', nome: 'Muda Pequena', madeira: 0, ciclosParaEvoluir: 18 },
+  2: { nivel: 2, id: 'jovem', nome: 'Árvore Jovem', madeira: 0, ciclosParaEvoluir: 24 },
+  3: { nivel: 3, id: 'crescendo', nome: 'Em Crescimento', madeira: 1, ciclosParaEvoluir: 30 },
+  4: { nivel: 4, id: 'adulta', nome: 'Árvore Adulta', madeira: 2, ciclosParaEvoluir: 36 },
+  5: { nivel: 5, id: 'madura', nome: 'Árvore Madura', madeira: 4, ciclosParaEvoluir: 42 },
+  6: { nivel: 6, id: 'ancian', nome: 'Árvore Anciã / Centenária', madeira: 8, ciclosParaEvoluir: null }
 };
+
+/**
+ * Recalcula o percentual de cobertura vegetal da floresta baseado na biomassa das árvores vivas.
+ * @param {object} floresta 
+ */
+function recalcularCoberturaVegetal(floresta) {
+  if (!floresta || !Array.isArray(floresta.arvores)) return 75;
+  const vivas = floresta.arvores.filter(a => a.estagio > 0 && a.status !== 'cortada');
+  // Cada árvore viva contribui com peso proporcional ao seu estágio (1 a 6)
+  const somaBiomassa = vivas.reduce((acc, a) => acc + (a.estagio || 1), 0);
+  // Capacidade referencial: 10 árvores adultas (peso 5) = 50 pontos = 100% de cobertura
+  const percentual = Math.min(100, Math.max(15, Math.round((somaBiomassa / 45) * 100)));
+  floresta.coberturaVegetalPercentual = percentual;
+  return percentual;
+}
 
 // Parâmetros Agrícolas Específicos por Cultura
 const PARAMETROS_AGRICULTURA = {
@@ -212,12 +228,13 @@ function validarAcaoEcologica(eco, serId, acao, regiao, parametros = {}, cicloAt
   const reg = String(regiao || '').toLowerCase();
   const tempo = calculadora.converterCicloParaTempoAurora(cicloAtual);
 
-  // 1. CORTAR ÁRVORE
+  // 1. CORTAR ÁRVORE (Fase 2.1: A árvore cortada vira toco inerte; histórico preservado; NÃO vira muda)
   if (acao === 'cortar_arvore' || acao === 'coletar_madeira') {
-    // Procura árvore na região no estágio >= 5 e com madeiraDisponivel > 0
+    // Procura árvore viva na região no estágio >= 4 e com madeiraDisponivel > 0
     const arvoreApta = eco.floresta.arvores.find(a => 
       (a.regiao === reg || (reg === 'floresta' && a.regiao === 'floresta')) && 
-      a.estagio >= 5 && 
+      a.estagio >= 4 && 
+      a.status !== 'cortada' &&
       a.madeiraDisponivel > 0
     );
 
@@ -230,13 +247,18 @@ function validarAcaoEcologica(eco, serId, acao, regiao, parametros = {}, cicloAt
       };
     }
 
-    // Autorizado: colhe a madeira e rebaixa para toco/solo preparado
+    // Autorizado: colhe a madeira e converte a árvore em toco/cepa cortada permanente
     const madeiraObtida = arvoreApta.madeiraDisponivel;
     arvoreApta.madeiraDisponivel = 0;
-    arvoreApta.estagio = 1; // Solo preparado / Toco
+    arvoreApta.estagio = 0; // Toco / Cepa cortada
+    arvoreApta.status = 'cortada';
+    arvoreApta.cicloCorte = cicloAtual;
+    arvoreApta.cortadaPor = serId;
     arvoreApta.ciclosNoEstagio = 0;
-    arvoreApta.saude = 50; // Rebrotamento
-    eco.floresta.coberturaVegetalPercentual = Math.max(20, eco.floresta.coberturaVegetalPercentual - 2);
+    arvoreApta.saude = 0;
+
+    // Recalcula a cobertura vegetal real da floresta após a perda do tronco
+    recalcularCoberturaVegetal(eco.floresta);
 
     registrarEventoAuditavel(eco, {
       tipo: 'CORTE_ARVORE',
@@ -249,9 +271,57 @@ function validarAcaoEcologica(eco, serId, acao, regiao, parametros = {}, cicloAt
 
     return {
       autorizado: true,
-      motivo: `Árvore ${arvoreApta.id} (${arvoreApta.especie}) cortada com sucesso, gerando ${madeiraObtida} unidades de madeira sólida.`,
+      motivo: `Árvore ${arvoreApta.id} (${arvoreApta.especie}) cortada com sucesso, gerando ${madeiraObtida} unidades de madeira sólida. O toco permanece no solo da floresta.`,
       recursoAlterado: { tipo: 'madeira', quantidade: madeiraObtida, arvoreId: arvoreApta.id },
       percepcaoSensorial: `O tronco cedeu com um estalo limpo e você recolheu ${madeiraObtida} toras pesadas de madeira.`
+    };
+  }
+
+  // 1b. PLANTAR ÁRVORE / MUDA (Fase 2.1: Gera um novo indivíduo com ID único e histórico novo)
+  if (acao === 'plantar_arvore' || acao === 'plantar_muda') {
+    const regioesFlorestais = ['floresta', 'bosque', 'clareira', 'acampamento'];
+    if (!regioesFlorestais.includes(reg)) {
+      return {
+        autorizado: false,
+        motivo: `Ação bloqueada: Solo na região ${reg} inadequado para silvicultura. Plante em áreas de floresta ou bosque.`,
+        recursoAlterado: null,
+        percepcaoSensorial: 'O terreno aqui é pedregoso ou arenoso demais para fixar raízes profundas.'
+      };
+    }
+
+    const especie = parametros.especie || 'ipe_nobre';
+    const novoId = `arv_${reg}_${cicloAtual}_${eco.floresta.arvores.length + 1}`;
+    const novaMuda = {
+      id: novoId,
+      regiao: reg === 'acampamento' ? 'bosque' : reg,
+      especie,
+      estagio: 1, // Muda Pequena
+      status: 'viva',
+      saude: 100,
+      madeiraDisponivel: 0,
+      ciclosNoEstagio: 0,
+      plantadoPor: serId,
+      cicloPlantio: cicloAtual,
+      origem: 'plantio_manual'
+    };
+
+    eco.floresta.arvores.push(novaMuda);
+    recalcularCoberturaVegetal(eco.floresta);
+
+    registrarEventoAuditavel(eco, {
+      tipo: 'PLANTIO_ARVORE',
+      serId,
+      arvoreId: novoId,
+      regiao: novaMuda.regiao,
+      especie,
+      ciclo: cicloAtual
+    });
+
+    return {
+      autorizado: true,
+      motivo: `Nova muda de ${especie} (${novoId}) plantada com sucesso na região ${novaMuda.regiao}.`,
+      recursoAlterado: { tipo: 'muda_plantada', arvoreId: novoId, especie },
+      percepcaoSensorial: `Você abriu uma cova no solo macio, acomodou a muda jovem de ${especie} e firmou a terra em volta com cuidado.`
     };
   }
 
@@ -523,8 +593,11 @@ function atualizarCicloEcologico(eco, cicloAtual = 0) {
     f.nivelAtual = Math.min(f.capacidadeMax, Math.round((f.nivelAtual + recarga) * 10) / 10);
   }
 
-  // 2. Crescimento e Regeneração das Árvores
+  // 2. Crescimento e Regeneração das Árvores (Fase 2.1: tocos cortados não evoluem; mudas novas surgem por dispersão)
   for (const arv of eco.floresta.arvores) {
+    // Tocos cortados (estagio 0) permanecem inertes no solo
+    if (arv.status === 'cortada' || arv.estagio === 0) continue;
+
     arv.ciclosNoEstagio = (arv.ciclosNoEstagio || 0) + 1;
     const estagioInfo = ESTAGIOS_ARVORE[arv.estagio];
 
@@ -535,6 +608,34 @@ function atualizarCicloEcologico(eco, cicloAtual = 0) {
       arv.saude = Math.min(100, arv.saude + 10);
     }
   }
+
+  // 2b. Dispersão Natural de Sementes nas Chuvas (Regeneração Biológica da Floresta)
+  // Se houver árvores maduras (>= 5) soltando sementes na estação das chuvas
+  if (tempo.estacaoInterna === 'chuvas' && cicloAtual % 60 === 0) {
+    const arvoresMaduras = eco.floresta.arvores.filter(a => a.estagio >= 5 && a.status !== 'cortada');
+    const totalVivas = eco.floresta.arvores.filter(a => a.estagio > 0 && a.status !== 'cortada').length;
+    // Se a floresta tiver árvores maduras e houver clareira (menos de 15 árvores vivas)
+    if (arvoresMaduras.length > 0 && totalVivas < 15) {
+      const matriz = arvoresMaduras[Math.floor(Math.random() * arvoresMaduras.length)];
+      const novaId = `arv_nativa_${cicloAtual}_${eco.floresta.arvores.length + 1}`;
+      eco.floresta.arvores.push({
+        id: novaId,
+        regiao: matriz.regiao || 'floresta',
+        especie: matriz.especie,
+        estagio: 1, // Muda Pequena
+        status: 'viva',
+        saude: 100,
+        madeiraDisponivel: 0,
+        ciclosNoEstagio: 0,
+        origem: 'dispersao_natural',
+        arvoreMatriz: matriz.id,
+        cicloOrigem: cicloAtual
+      });
+    }
+  }
+
+  // Recalcula a cobertura vegetal real baseada na biomassa viva
+  recalcularCoberturaVegetal(eco.floresta);
 
   // 3. Pomares: Frutificação e Apodrecimento Natural
   for (const frut of eco.pomares.frutiferas) {
