@@ -3222,6 +3222,76 @@ const servidor = http.createServer(async (req, res) => {
     }
   }
 
+  // ROTAS DE EVOLUÇÃO COGNITIVA 2026: MEMÓRIA EVOLUTIVA, ENDPOINTING DE VOZ E LIMPEZA INTELIGENTE DE RESÍDUOS
+  if (req.url && (req.url.startsWith('/sistema/residuos') || req.url.startsWith('/memoria-evolutiva') || req.url.startsWith('/voz/avaliar-turno'))) {
+    const urlParsed = new URL(req.url, 'http://127.0.0.1');
+    const pathname = urlParsed.pathname;
+    const entAlvo = urlParsed.searchParams.get('entidade') || __entidadeNormalizada || 'icaro';
+
+    if (req.method === 'GET' && pathname === '/sistema/residuos/diagnosticar') {
+      try {
+        const Limpeza = require('./nucleo-limpeza-inteligente');
+        const diag = Limpeza.diagnosticarResiduos();
+        res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+        res.end(JSON.stringify(diag));
+      } catch (e) {
+        res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+        res.end(JSON.stringify({ ok: false, erro: e.message }));
+      }
+      return;
+    }
+
+    if (req.method === 'POST' && pathname === '/sistema/residuos/limpar') {
+      const bufs = [];
+      req.on('data', c => bufs.push(c));
+      req.on('end', () => {
+        try {
+          const body = JSON.parse(Buffer.concat(bufs).toString('utf8') || '{}');
+          const Limpeza = require('./nucleo-limpeza-inteligente');
+          const r = Limpeza.limparResiduosSeguros({ confirmado: body.confirmado === true, solicitante: body.solicitante || 'Rafael' });
+          res.writeHead(r.ok ? 200 : 400, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+          res.end(JSON.stringify(r));
+        } catch (e) {
+          res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+          res.end(JSON.stringify({ ok: false, erro: e.message }));
+        }
+      });
+      return;
+    }
+
+    if (req.method === 'GET' && pathname === '/memoria-evolutiva/resumo') {
+      try {
+        const MemEvol = require('./nucleo-memoria-evolutiva');
+        const q = urlParsed.searchParams.get('q') || '';
+        const rec = MemEvol.recuperarContextoEvolutivo(entAlvo, q, 5);
+        res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+        res.end(JSON.stringify({ ok: true, ...rec }));
+      } catch (e) {
+        res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+        res.end(JSON.stringify({ ok: false, erro: e.message }));
+      }
+      return;
+    }
+
+    if (req.method === 'POST' && pathname === '/voz/avaliar-turno') {
+      const bufs = [];
+      req.on('data', c => bufs.push(c));
+      req.on('end', () => {
+        try {
+          const body = JSON.parse(Buffer.concat(bufs).toString('utf8') || '{}');
+          const EndpointVoz = require('./nucleo-endpointing-voz');
+          const av = EndpointVoz.avaliarEndpointing({ entidade: body.entidade || entAlvo, ...body });
+          res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+          res.end(JSON.stringify({ ok: true, ...av }));
+        } catch (e) {
+          res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+          res.end(JSON.stringify({ ok: false, erro: e.message }));
+        }
+      });
+      return;
+    }
+  }
+
   // CORS CONSOLIDADO (Permite Web, Electron e App Capacitor)
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');

@@ -497,6 +497,18 @@ async function montarPromptPuro(pergunta, remetenteAtual, opcoesTeste, ctx) {
     }
   } catch (_) {}
 
+  // MEMÓRIA EVOLUTIVA MULTIESCALA (RGMem + ZifaMem — cache TTL 5s, somente se relevante, preserva KV Cache)
+  try {
+    const MemEvol = require('./nucleo-memoria-evolutiva');
+    if (MemEvol && typeof MemEvol.obterBlocoContextoEvolutivo === 'function') {
+      const blocoEvol = MemEvol.obterBlocoContextoEvolutivo(entidadePrompt, pergunta);
+      if (blocoEvol) {
+        system += '\n\n' + blocoEvol;
+        fontesUltimoPrompt.memoriaEvolutiva = true;
+      }
+    }
+  } catch (_) {}
+
   // CONSUMO DE ANEXO INDIVIDUAL DO USUÁRIO (Fase 6 — Leitura Multimodal, isolado por entidade)
   if (opcoes && opcoes.anexoContexto && typeof opcoes.anexoContexto === 'object') {
     const ax = opcoes.anexoContexto;

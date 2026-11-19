@@ -3276,6 +3276,48 @@ body.pulso-sonho-motor .sonho-motor-status {
   <button id="mostrarConversa" type="button" title="A conversa fica escondida. Clique para mostrar ou ocultar.">Mostrar conversa</button>
   <button id="btnSaudeIntegridadeConversa" type="button" title="SAÚDE E INTEGRIDADE DA CONVERSA: Verificar histórico, quarentena de suspeitos, origens, restauração e limpeza autorizada">🛡️ Saúde e Integridade da Conversa</button>
   <button id="btnOficinaUtilidadesReais" type="button" title="OFICINA DE UTILIDADES REAIS & FLUXO DE CONHECIMENTO: Catálogo auditado de ferramentas, recuperação de pesquisas antigas e execução determinística">🧰 Oficina de Utilidades & Catálogo</button>
+<button id="btnLimpezaInteligenteResiduos" type="button" title="LIMPEZA INTELIGENTE DE RESÍDUOS: Diagnostica e remove apenas arquivos temporários e lixos técnicos que causam lentidão, sem nunca tocar em memórias ou históricos">🧹 Limpeza Inteligente de Resíduos</button>
+<script>
+(function inicializarLimpezaInteligente() {
+  const btn = document.getElementById('btnLimpezaInteligenteResiduos');
+  if (!btn) return;
+  btn.addEventListener('click', async () => {
+    btn.disabled = true;
+    const orig = btn.textContent;
+    btn.textContent = '⏳ Verificando resíduos...';
+    try {
+      const rDiag = await fetch('/sistema/residuos/diagnosticar');
+      const diag = await rDiag.json();
+      if (!diag.ok) {
+        alert('Não foi possível diagnosticar resíduos: ' + (diag.erro || 'erro desconhecido'));
+        return;
+      }
+      if (diag.totalResiduosSeguros === 0) {
+        alert(diag.mensagemAmigavel);
+        return;
+      }
+      const lista = (diag.residuos || []).slice(0, 8).map(x => '- ' + x.caminhoRelativo).join('\n');
+      const confirmar = confirm(
+        diag.mensagemAmigavel + '\n\nItens seguros identificados:\n' + lista +
+        '\n\nDeseja limpar agora? (Memórias canônicas e históricos permanecem 100% protegidos.)'
+      );
+      if (!confirmar) return;
+      const rLimp = await fetch('/sistema/residuos/limpar', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ confirmado: true, solicitante: 'usuario_app' })
+      });
+      const limp = await rLimp.json();
+      alert(limp.ok ? limp.mensagemAmigavel : ('Falha na limpeza: ' + (limp.erro || 'erro')));
+    } catch (e) {
+      alert('Erro ao comunicar com o servidor de limpeza: ' + e.message);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = orig;
+    }
+  });
+})();
+</script>
   <button id="vigiarPresencaIcaro" type="button" title="Vigiar: detecta quando alguem aparece na frente da camera. Consome GPU leve (~100MB).">Vigiar</button>
   <span id="statusPresenca">inativo</span>
   <video id="videoCameraIcaro" muted autoplay playsinline aria-label="Previa local da camera" style="display:none;width:160px;max-height:120px;object-fit:cover;border-radius:12px"></video>
