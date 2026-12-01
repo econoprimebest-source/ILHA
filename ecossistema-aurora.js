@@ -17,6 +17,7 @@
 const fs = require('fs');
 const path = require('path');
 const calculadora = require('./calculadora-temporal-aurora');
+const http = require('http');
 
 const ARQ_ECOSSISTEMA = path.join(__dirname, 'ecossistema-aurora.json');
 const ARQ_ECOSSISTEMA_TMP = path.join(__dirname, 'ecossistema-aurora.tmp');
@@ -577,13 +578,59 @@ function validarAcaoEcologica(eco, serId, acao, regiao, parametros = {}, cicloAt
 }
 
 /**
+ * Chama o worker QRNG local e retorna evento quântico para o ciclo.
+ * Fallback: calmaria silenciosa se worker estiver fora (modo offline).
+ * @returns {Object} evento com tipo, descricao e fonte
+ */
+function gerarEventoQuantico() {
+  return new Promise((resolve) => {
+    const req = http.get('http://localhost:8815/evento', { timeout: 2000 }, (res) => {
+      let data = '';
+      res.on('data', chunk => data += chunk);
+      res.on('end', () => {
+        try {
+          const parsed = JSON.parse(data);
+          resolve({
+            tipo: parsed.evento.tipo,
+            descricao: parsed.evento.descricao,
+            fonte: 'quantum',
+            valor_quantico: parsed.valor_quantico
+          });
+        } catch (e) {
+          console.error('[QUANTUM] parse error:', e.message);
+          resolve({ tipo: 'calmaria', descricao: 'Tudo permanece tranquilo', fonte: 'fallback' });
+        }
+      });
+    });
+    req.on('error', () => {
+      resolve({ tipo: 'calmaria', descricao: 'Tudo permanece tranquilo', fonte: 'fallback-offline' });
+    });
+    req.on('timeout', () => {
+      req.destroy();
+      resolve({ tipo: 'calmaria', descricao: 'Tudo permanece tranquilo', fonte: 'fallback-timeout' });
+    });
+  });
+}
+
+/**
  * Atualização biológica e ecológica do mundo (executada a cada ciclo confirmado).
  * Regenera fontes de água, faz árvores e plantações crescerem e repõe fauna sustentável.
  * 
  * @param {object} eco Estado ecológico
  * @param {number} cicloAtual Ciclo do mundo
+ * @returns {Promise<void>}
  */
-function atualizarCicloEcologico(eco, cicloAtual = 0) {
+async function atualizarCicloEcologico(eco, cicloAtual = 0) {
+  // EVENTO QUÂNTICO DO CICLO
+  const eventoQuantico = await gerarEventoQuantico();
+  if (eventoQuantico && eventoQuantico.tipo !== 'calmaria') {
+    registrarEventoAuditavel(eco, {
+      tipo: eventoQuantico.tipo,
+      descricao: eventoQuantico.descricao,
+      fonte: eventoQuantico.fonte
+    });
+  }
+
   eco.ultimaAtualizacaoCiclo = cicloAtual;
   const tempo = calculadora.converterCicloParaTempoAurora(cicloAtual);
 

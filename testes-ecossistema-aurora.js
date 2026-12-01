@@ -6,6 +6,9 @@ const ecoMotor = require('./ecossistema-aurora');
 
 console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DO MOTOR ECOLÓGICO DE AURORA...');
 
+// Wrapper assíncrono: atualizarCicloEcologico() agora é async (integração QRNG Fase 1)
+async function main() {
+
 // 1. Teste de Ciclo de Vida das Árvores, Toco Cortado Inerte e Plantio (Fase 2.1)
 {
   console.log('1. Testando ciclo de vida das árvores, toco cortado inerte e plantio (Fase 2.1)...');
@@ -45,7 +48,7 @@ console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DO MOTOR ECOLÓGICO DE AUROR
 
   // Passam 50 ciclos: comprova que os tocos NÃO evoluem nem voltam a ser mudas
   for (let c = 15; c <= 65; c++) {
-    ecoMotor.atualizarCicloEcologico(eco, c);
+    await ecoMotor.atualizarCicloEcologico(eco, c);
   }
   assert.strictEqual(toco.estagio, 0, 'Toco cortado NÃO pode voltar a ser muda por decurso de tempo');
   assert.strictEqual(toco.status, 'cortada', 'Status deve permanecer cortada');
@@ -64,7 +67,7 @@ console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DO MOTOR ECOLÓGICO DE AUROR
 
   // A nova muda evolui com ciclos de crescimento
   for (let c = 67; c <= 86; c++) {
-    ecoMotor.atualizarCicloEcologico(eco, c);
+    await ecoMotor.atualizarCicloEcologico(eco, c);
   }
   assert(novaMuda.estagio > 1, 'Nova muda plantada deve evoluir para jovem com os ciclos');
   console.log('  -> Evolução biológica da nova muda comprovada para estágio:', novaMuda.estagio);
@@ -97,7 +100,7 @@ console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DO MOTOR ECOLÓGICO DE AUROR
   frut.frutosRestantes = 5;
   frut.mesesProducao = [1, 2]; // não inclui mês 8 (seca)
   for (let c = 1260; c <= 1272; c++) { // Ciclo 1260 é no Mês 8
-    ecoMotor.atualizarCicloEcologico(eco, c);
+    await ecoMotor.atualizarCicloEcologico(eco, c);
   }
   assert(frut.frutosPerdidos > 0, 'Frutos não colhidos devem apodrecer fora de época');
   console.log('  -> Apodrecimento natural fora de época comprovado. Frutos perdidos:', frut.frutosPerdidos);
@@ -123,7 +126,7 @@ console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DO MOTOR ECOLÓGICO DE AUROR
 
   // Reprodução e recuperação populacional no mês de reprodução (Mês 1)
   for (let c = 0; c <= 30; c++) {
-    ecoMotor.atualizarCicloEcologico(eco, c);
+    await ecoMotor.atualizarCicloEcologico(eco, c);
   }
   assert(peixeRio.populacaoAtual > peixeRio.limiteSustentavel, 'População de peixes deve ter se recuperado');
   console.log('  -> População recuperada biologicamente:', peixeRio.populacaoAtual);
@@ -148,7 +151,7 @@ console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DO MOTOR ECOLÓGICO DE AUROR
   // Teste C: Maturação e colheita
   // Avança ciclos para amadurecer
   for (let c = 1; c <= 30; c++) {
-    ecoMotor.atualizarCicloEcologico(eco, c);
+    await ecoMotor.atualizarCicloEcologico(eco, c);
   }
   const colheita = ecoMotor.validarAcaoEcologica(eco, 'maria', 'colher_horta', 'fazenda', {}, 31);
   assert.strictEqual(colheita.autorizado, true, 'Colheita deve ser autorizada após maturação');
@@ -197,3 +200,9 @@ console.log('🧪 INICIANDO TESTES DETERMINÍSTICOS DO MOTOR ECOLÓGICO DE AUROR
 }
 
 console.log('✅ TODOS OS TESTES DETERMINÍSTICOS DO MOTOR ECOLÓGICO APROVADOS COM SUCESSO!');
+}
+
+main().catch((erro) => {
+  console.error('❌ FALHA NOS TESTES DO MOTOR ECOLÓGICO:', erro);
+  process.exit(1);
+});

@@ -528,13 +528,31 @@ if (iniciativaAutorizada && ser.id === 'icaro') { // só Ícaro proativo (Elara 
 	// ATUALIZAÇÃO DO MOTOR ECOLÓGICO E CALCULADORA TEMPORAL (FASE 2)
 	try {
 		const ecoFinal = obterEcoAurora();
-		ecoAurora.atualizarCicloEcologico(ecoFinal, estado.mundo.tempo.ciclo);
+		await ecoAurora.atualizarCicloEcologico(ecoFinal, estado.mundo.tempo.ciclo);
 		ecoAurora.salvarEcossistema(ecoFinal);
 
 		const marcacaoDupla = calcAurora.gerarMarcacaoTemporal(estado.mundo.tempo.ciclo);
 		estado.mundo.tempoAurora = marcacaoDupla.tempoAurora;
 		estado.mundo.dataTerrestre = marcacaoDupla.dataTerrestre;
 		estado.mundo.timestampReal = marcacaoDupla.timestampReal;
+
+		// CÉREBRO DO MUNDO & SOCIEDADE (FASE 3 & FASE 4)
+		try {
+			const { cerebroDoMundoGlobal } = require('./cerebro-mundo-aurora');
+			const diagMundo = cerebroDoMundoGlobal.avaliarMundo(estado.mundo, ecoFinal);
+			estado.mundo.diagnosticoAmbiental = {
+				escassez: diagMundo.escassez,
+				abundancia: diagMundo.abundancia,
+				problemasColetivos: diagMundo.problemasColetivos.map(p => p.descricao)
+			};
+
+			// FASE 4: INICIATIVA E VIDA SOCIAL
+			const { iniciativaSocialGlobal } = require('./iniciativa-social-aurora');
+			estado.mundo.iniciativaSocial = {
+				totalObjetivosAtivos: Object.values(iniciativaSocialGlobal.estado.objetivosAtivos).flat().length,
+				totalInteracoesSociais: iniciativaSocialGlobal.estado.memoriaSocial.length
+			};
+		} catch (eCerebroMundo) {}
 	} catch (eEcoFinal) {
 		console.error('[ECOSSISTEMA:ERRO_ATUALIZACAO]', eEcoFinal.message);
 	}
