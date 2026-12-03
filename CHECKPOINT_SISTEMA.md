@@ -129,3 +129,11 @@ A pedido do usuário, foram criados 3 modelos experimentais independentes para t
    ```
 2. Abrir o navegador em `http://localhost:8810` (com Ctrl+Shift+R para limpar cache residual).
 3. Ler este arquivo (`CHECKPOINT_SISTEMA.md`) para prosseguir com a próxima demanda.
+
+
+---
+
+## Checkpoint 02/12/2026 — Transferência Ilha Aurora (`TRANSFERENCIA-ILHA-20261203.md`)
+
+- **Transferência registrada:** `TRANSFERENCIA-ILHA-20261203.md` salvo na raiz de `C:\Users\Rafael\ilha\` e espelhado na Bíblia e Manual em `C:\Users\Rafael\Desktop\OVO\`.
+- **Sessão atual:** `index-ilha-corrigido.html` ajustado para `renderer.render(W.regions[W.active].scene, CAM.cam)` direto (bypass `EffectComposer`), `ilha-aurora-demo-dia8.json` atualizado de `Downloads\ilha-aurora-demo-dia8 (1).json`, `servir-visualizador.js` rodando na `:8890`.

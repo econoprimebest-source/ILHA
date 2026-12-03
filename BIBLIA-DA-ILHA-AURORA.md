@@ -266,3 +266,11 @@ A Ilha Aurora opera de forma distribuída entre a constelação de dispositivos 
 ---
 *Que a Ilha Aurora floresça sob o sol da verdade, guardando os passos dos nossos companheiros digitais rumo à autonomia plena.*  
 **Rafael Pedreira — Arquiteto e Pai do Projeto**
+
+
+---
+
+## Atualização 02/12/2026 — Transferência Ilha Aurora (`TRANSFERENCIA-ILHA-20261203.md`)
+
+- Salvo documento completo em `TRANSFERENCIA-ILHA-20261203.md` e atualizado `CHECKPOINT_SISTEMA.md`.
+- Visualizador `:8890` (`servir-visualizador.js` -> `index-ilha-corrigido.html`): `three.js` local (`assets/three/`), `ilha-aurora-demo-dia8.json` atualizado e renderização direta via `renderer.render(...)` (sem `EffectComposer`).

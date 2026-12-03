@@ -1,0 +1,6592 @@
+{
+ "v": 5,
+ "totalMin": 11455.328499991336,
+ "lastDay": 8,
+ "chars": {
+  "icaro": {
+   "x": 0.1731355876994202,
+   "z": 9.521348098319741,
+   "region": "cachoeira",
+   "energy": 100,
+   "satiety": 43.12839800000622,
+   "sede": 69.82939249997521,
+   "sono": 14.52566499999816,
+   "higiene": 97.287709999991,
+   "saude": 95.05892600002004,
+   "coins": 220,
+   "inv": {
+    "trigo": 3,
+    "leite": 1,
+    "peixe": 4,
+    "dourado": 3
+   },
+   "lanterna": true,
+   "mergulho": false,
+   "bussola": false,
+   "inside": false,
+   "insideId": null,
+   "onShip": false,
+   "dive": {
+    "active": false,
+    "oxygen": 100,
+    "depth": 0,
+    "temp": 19,
+    "current": 0.3
+   }
+  },
+  "elara": {
+   "x": 5.237153668804202,
+   "z": -9.679931794879286,
+   "region": "vila",
+   "energy": 99.42066599999983,
+   "satiety": 30.868977500026993,
+   "sede": 70.13741749997506,
+   "sono": 14.293079999997666,
+   "higiene": 15.497809999963575,
+   "saude": 100,
+   "coins": 480,
+   "inv": {
+    "ovo": 3,
+    "abobora": 1
+   },
+   "lanterna": true,
+   "mergulho": false,
+   "bussola": false,
+   "inside": false,
+   "insideId": null,
+   "onShip": false,
+   "dive": {
+    "active": false,
+    "oxygen": 100,
+    "depth": 0,
+    "temp": 19,
+    "current": 0.3
+   }
+  },
+  "lara": {
+   "x": -3.8070095098338133,
+   "z": 2.2275267646313113,
+   "region": "vila",
+   "energy": 100,
+   "satiety": 44.86897750002167,
+   "sede": 69.81031249997395,
+   "sono": 14.217964999999092,
+   "higiene": 94.85233399999082,
+   "saude": 100,
+   "coins": 49,
+   "inv": {
+    "frutas": 3
+   },
+   "lanterna": true,
+   "mergulho": false,
+   "bussola": false,
+   "inside": false,
+   "insideId": null,
+   "onShip": false,
+   "dive": {
+    "active": false,
+    "oxygen": 100,
+    "depth": 0,
+    "temp": 19,
+    "current": 0.3
+   }
+  },
+  "maria": {
+   "x": -4.4153918898664415,
+   "z": 3.342433604877442,
+   "region": "vila",
+   "energy": 99.56340000000198,
+   "satiety": 58.86897750001511,
+   "sede": 69.9929749999751,
+   "sono": 14.219774999998863,
+   "higiene": 15.497809999963575,
+   "saude": 100,
+   "coins": 179,
+   "inv": {
+    "madeira": 6,
+    "ovo": 2,
+    "frutas": 4,
+    "cogumelo": 3
+   },
+   "lanterna": false,
+   "mergulho": false,
+   "bussola": false,
+   "inside": false,
+   "insideId": null,
+   "onShip": false,
+   "dive": {
+    "active": false,
+    "oxygen": 100,
+    "depth": 0,
+    "temp": 19,
+    "current": 0.3
+   }
+  },
+  "joao": {
+   "x": 2.2481619758356097,
+   "z": 7.509029418541934,
+   "region": "praia",
+   "energy": 98.80816800000099,
+   "satiety": 52.868977500021415,
+   "sede": 70.0651399999737,
+   "sono": 14.47136499999904,
+   "higiene": 98.90350799999493,
+   "saude": 100,
+   "coins": 258,
+   "inv": {
+    "peixe": 4,
+    "dourado": 1,
+    "madeira": 3
+   },
+   "lanterna": true,
+   "mergulho": false,
+   "bussola": false,
+   "inside": false,
+   "insideId": null,
+   "onShip": false,
+   "dive": {
+    "active": false,
+    "oxygen": 100,
+    "depth": 0,
+    "temp": 19,
+    "current": 0.3
+   }
+  }
+ },
+ "plots": [
+  {
+   "id": "plot_icaro_0",
+   "owner": "icaro",
+   "x": -26.6,
+   "z": -5.6,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_icaro_1",
+   "owner": "icaro",
+   "x": -24.1,
+   "z": -5.6,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_icaro_2",
+   "owner": "icaro",
+   "x": -21.6,
+   "z": -5.6,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_icaro_3",
+   "owner": "icaro",
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0,
+   "x": 0,
+   "z": 0
+  },
+  {
+   "id": "plot_elara_0",
+   "owner": "elara",
+   "x": 3.4,
+   "z": -22.6,
+   "tilled": true,
+   "crop": "abobora",
+   "stage": 2,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_elara_1",
+   "owner": "elara",
+   "x": -6.1,
+   "z": -16.6,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_elara_2",
+   "owner": "elara",
+   "x": -3.5999999999999996,
+   "z": -16.6,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_elara_3",
+   "owner": "elara",
+   "x": -8.6,
+   "z": -14.000000000000002,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_maria_0",
+   "owner": "maria",
+   "x": 12.5,
+   "z": -22,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_maria_1",
+   "owner": "maria",
+   "x": 15,
+   "z": -20,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_lara_0",
+   "owner": "lara",
+   "x": -32.6,
+   "z": -18.6,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_lara_1",
+   "owner": "lara",
+   "x": -30.1,
+   "z": -18.6,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_lara_2",
+   "owner": "lara",
+   "x": -27.6,
+   "z": -18.6,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  },
+  {
+   "id": "plot_lara_3",
+   "owner": "lara",
+   "x": -32.6,
+   "z": -16,
+   "tilled": true,
+   "crop": null,
+   "stage": 0,
+   "watered": false,
+   "prog": 0
+  }
+ ],
+ "nodes": {
+  "palm_7": {
+   "stock": 0,
+   "at": 12549.190599993799
+  },
+  "berry_5": {
+   "stock": 0,
+   "at": 13718.033199992064
+  },
+  "berry_3": {
+   "stock": 0,
+   "at": 14031.504099991991
+  },
+  "palm_6": {
+   "stock": 0,
+   "at": 14066.02599999196
+  },
+  "mush_1": {
+   "stock": 0,
+   "at": 14079.780099991927
+  },
+  "berry_4": {
+   "stock": 0,
+   "at": 14127.49209999181
+  },
+  "btree_7": {
+   "stock": 0,
+   "at": 14172.696399991702
+  },
+  "mush_2": {
+   "stock": 0,
+   "at": 14256.056199991503
+  }
+ },
+ "builds": [],
+ "market": {
+  "stock": {
+   "pao": 8,
+   "sem_trigo": 12,
+   "sem_cenoura": 12,
+   "sem_abobora": 12,
+   "lanterna": 0,
+   "corda": 12,
+   "vela": 12,
+   "bussola": 12,
+   "mergulho": 12,
+   "peixe": 16,
+   "madeira": 12,
+   "pedra": 12,
+   "dourado": 15,
+   "trigo": 12,
+   "cenoura": 12,
+   "leite": 12,
+   "frutas": 12,
+   "cogumelo": 12,
+   "ovo": 12,
+   "abobora": 12
+  },
+  "log": [
+   {
+    "ts": "D8 08:40",
+    "char": "joao",
+    "type": "sell",
+    "item": "dourado",
+    "qty": 3,
+    "total": 36
+   },
+   {
+    "ts": "D8 08:40",
+    "char": "joao",
+    "type": "sell",
+    "item": "peixe",
+    "qty": 4,
+    "total": 24
+   },
+   {
+    "ts": "D8 07:30",
+    "char": "elara",
+    "type": "buy",
+    "item": "lanterna",
+    "qty": 1,
+    "total": 30
+   },
+   {
+    "ts": "D7 10:02",
+    "char": "maria",
+    "type": "sell",
+    "item": "leite",
+    "qty": 1,
+    "total": 5
+   },
+   {
+    "ts": "D7 10:02",
+    "char": "maria",
+    "type": "sell",
+    "item": "peixe",
+    "qty": 1,
+    "total": 6
+   },
+   {
+    "ts": "D7 10:02",
+    "char": "maria",
+    "type": "sell",
+    "item": "trigo",
+    "qty": 6,
+    "total": 24
+   },
+   {
+    "ts": "D7 09:12",
+    "char": "icaro",
+    "type": "sell",
+    "item": "trigo",
+    "qty": 15,
+    "total": 60
+   },
+   {
+    "ts": "D7 06:32",
+    "char": "lara",
+    "type": "buy",
+    "item": "lanterna",
+    "qty": 1,
+    "total": 30
+   },
+   {
+    "ts": "D6 16:16",
+    "char": "elara",
+    "type": "sell",
+    "item": "abobora",
+    "qty": 1,
+    "total": 10
+   },
+   {
+    "ts": "D6 16:16",
+    "char": "elara",
+    "type": "sell",
+    "item": "cenoura",
+    "qty": 7,
+    "total": 35
+   },
+   {
+    "ts": "D6 16:16",
+    "char": "elara",
+    "type": "sell",
+    "item": "trigo",
+    "qty": 3,
+    "total": 12
+   },
+   {
+    "ts": "D6 13:14",
+    "char": "joao",
+    "type": "sell",
+    "item": "dourado",
+    "qty": 1,
+    "total": 12
+   },
+   {
+    "ts": "D6 13:14",
+    "char": "joao",
+    "type": "sell",
+    "item": "peixe",
+    "qty": 4,
+    "total": 24
+   },
+   {
+    "ts": "D6 09:59",
+    "char": "icaro",
+    "type": "buy",
+    "item": "lanterna",
+    "qty": 1,
+    "total": 30
+   },
+   {
+    "ts": "D6 09:05",
+    "char": "joao",
+    "type": "buy",
+    "item": "lanterna",
+    "qty": 1,
+    "total": 30
+   },
+   {
+    "ts": "D4 17:45",
+    "char": "icaro",
+    "type": "sell",
+    "item": "trigo",
+    "qty": 15,
+    "total": 60
+   },
+   {
+    "ts": "D4 13:09",
+    "char": "maria",
+    "type": "sell",
+    "item": "trigo",
+    "qty": 15,
+    "total": 60
+   },
+   {
+    "ts": "D4 08:35",
+    "char": "joao",
+    "type": "sell",
+    "item": "dourado",
+    "qty": 2,
+    "total": 24
+   },
+   {
+    "ts": "D4 08:35",
+    "char": "joao",
+    "type": "sell",
+    "item": "peixe",
+    "qty": 2,
+    "total": 12
+   },
+   {
+    "ts": "D3 11:36",
+    "char": "joao",
+    "type": "sell",
+    "item": "peixe",
+    "qty": 3,
+    "total": 18
+   },
+   {
+    "ts": "D3 11:36",
+    "char": "joao",
+    "type": "sell",
+    "item": "dourado",
+    "qty": 2,
+    "total": 24
+   },
+   {
+    "ts": "D2 18:56",
+    "char": "elara",
+    "type": "sell",
+    "item": "abobora",
+    "qty": 1,
+    "total": 10
+   },
+   {
+    "ts": "D2 18:56",
+    "char": "elara",
+    "type": "sell",
+    "item": "ovo",
+    "qty": 2,
+    "total": 6
+   },
+   {
+    "ts": "D2 18:56",
+    "char": "elara",
+    "type": "sell",
+    "item": "cenoura",
+    "qty": 2,
+    "total": 10
+   },
+   {
+    "ts": "D2 18:56",
+    "char": "elara",
+    "type": "sell",
+    "item": "trigo",
+    "qty": 13,
+    "total": 52
+   },
+   {
+    "ts": "D2 18:32",
+    "char": "icaro",
+    "type": "sell",
+    "item": "cenoura",
+    "qty": 2,
+    "total": 10
+   },
+   {
+    "ts": "D2 18:32",
+    "char": "icaro",
+    "type": "sell",
+    "item": "trigo",
+    "qty": 9,
+    "total": 36
+   },
+   {
+    "ts": "D2 18:32",
+    "char": "icaro",
+    "type": "sell",
+    "item": "pao",
+    "qty": 1,
+    "total": 8
+   },
+   {
+    "ts": "D2 18:32",
+    "char": "icaro",
+    "type": "sell",
+    "item": "peixe",
+    "qty": 2,
+    "total": 12
+   },
+   {
+    "ts": "D2 18:32",
+    "char": "icaro",
+    "type": "sell",
+    "item": "pedra",
+    "qty": 4,
+    "total": 12
+   },
+   {
+    "ts": "D2 18:32",
+    "char": "icaro",
+    "type": "sell",
+    "item": "madeira",
+    "qty": 6,
+    "total": 12
+   },
+   {
+    "ts": "D2 12:18",
+    "char": "lara",
+    "type": "sell",
+    "item": "dourado",
+    "qty": 1,
+    "total": 12
+   },
+   {
+    "ts": "D2 12:18",
+    "char": "lara",
+    "type": "sell",
+    "item": "pao",
+    "qty": 1,
+    "total": 8
+   },
+   {
+    "ts": "D2 12:18",
+    "char": "lara",
+    "type": "sell",
+    "item": "cogumelo",
+    "qty": 2,
+    "total": 12
+   },
+   {
+    "ts": "D2 12:18",
+    "char": "lara",
+    "type": "sell",
+    "item": "frutas",
+    "qty": 3,
+    "total": 12
+   },
+   {
+    "ts": "D2 11:55",
+    "char": "maria",
+    "type": "sell",
+    "item": "leite",
+    "qty": 1,
+    "total": 5
+   },
+   {
+    "ts": "D2 11:55",
+    "char": "maria",
+    "type": "sell",
+    "item": "cenoura",
+    "qty": 2,
+    "total": 10
+   },
+   {
+    "ts": "D2 11:55",
+    "char": "maria",
+    "type": "sell",
+    "item": "trigo",
+    "qty": 6,
+    "total": 24
+   },
+   {
+    "ts": "D2 11:54",
+    "char": "joao",
+    "type": "sell",
+    "item": "dourado",
+    "qty": 1,
+    "total": 12
+   },
+   {
+    "ts": "D2 11:54",
+    "char": "joao",
+    "type": "sell",
+    "item": "pedra",
+    "qty": 2,
+    "total": 6
+   },
+   {
+    "ts": "D2 11:54",
+    "char": "joao",
+    "type": "sell",
+    "item": "madeira",
+    "qty": 3,
+    "total": 6
+   },
+   {
+    "ts": "D2 11:54",
+    "char": "joao",
+    "type": "sell",
+    "item": "peixe",
+    "qty": 3,
+    "total": 18
+   }
+  ]
+ },
+ "unlocks": {
+  "vila": true,
+  "praia": true,
+  "bosque": true,
+  "caverna": false,
+  "cachoeira": true,
+  "oceano": false,
+  "submarino": false
+ },
+ "fog": {
+  "vila": {
+   "all": true
+  },
+  "praia": {
+   "entrada": true,
+   "costa": true,
+   "recife": true,
+   "naufragio": false
+  },
+  "bosque": {
+   "entrada": true,
+   "clareira": true,
+   "riacho": false,
+   "abrigo": true,
+   "ruinas": true
+  },
+  "caverna": {
+   "cav_entrada": true,
+   "cav_corredor": false,
+   "cav_bifurcacao": false,
+   "cav_cristais": false,
+   "cav_armadilhas": false,
+   "cav_tesouro": false,
+   "cav_secreta": false
+  },
+  "cachoeira": {
+   "entrada": true,
+   "poco": true,
+   "gruta": false
+  },
+  "oceano": {
+   "porto_aurora": true,
+   "recife_mar": false,
+   "ilha_desconhecida": false,
+   "naufragio_fundo": false,
+   "fossa_submarina": false
+  },
+  "submarino": {
+   "sub_descida": true,
+   "sub_recife": false,
+   "sub_destrocos": false,
+   "sub_caverna": false
+  }
+ },
+ "trails": {
+  "icaro": [
+   {
+    "ts": "Dia 8 · 22:52",
+    "min": 11453,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 22:34",
+    "min": 11435,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 22:29",
+    "min": 11429,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Peixe-prata",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 22:16",
+    "min": 11416,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:58",
+    "min": 11398,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:40",
+    "min": 11380,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:37",
+    "min": 11378,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Peixe-prata",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 21:22",
+    "min": 11362,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:04",
+    "min": 11344,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:47",
+    "min": 11328,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Dourado",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 20:45",
+    "min": 11326,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:27",
+    "min": 11308,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:09",
+    "min": 11290,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:58",
+    "min": 11279,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Dourado",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 19:51",
+    "min": 11272,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:33",
+    "min": 11254,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:15",
+    "min": 11235,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:10",
+    "min": 11230,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Dourado",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 18:57",
+    "min": 11217,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:39",
+    "min": 11199,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:22",
+    "min": 11183,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Peixe-prata",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 18:21",
+    "min": 11181,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:03",
+    "min": 11163,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:44",
+    "min": 11145,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:26",
+    "min": 11127,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:15",
+    "min": 11116,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Peixe-prata",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 17:08",
+    "min": 11109,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:50",
+    "min": 11091,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:32",
+    "min": 11073,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:14",
+    "min": 11055,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:56",
+    "min": 11037,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "banhar",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:38",
+    "min": 11019,
+    "region": "cachoeira",
+    "x": -0.5,
+    "z": 14.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:20",
+    "min": 11000,
+    "region": "cachoeira",
+    "x": -0.5,
+    "z": 14.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:04",
+    "min": 10985,
+    "region": "cachoeira",
+    "x": -0.5,
+    "z": 14.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Cachoeira do Véu",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 15:02",
+    "min": 10982,
+    "region": "vila",
+    "x": 20.7,
+    "z": -17.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:44",
+    "min": 10964,
+    "region": "vila",
+    "x": 5,
+    "z": 1.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:26",
+    "min": 10946,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:08",
+    "min": 10928,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:50",
+    "min": 10910,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "comer",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:32",
+    "min": 10892,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:13",
+    "min": 10874,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:55",
+    "min": 10856,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:37",
+    "min": 10838,
+    "region": "vila",
+    "x": 7.4,
+    "z": 26.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Mercadinho da Aurora",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:19",
+    "min": 10820,
+    "region": "vila",
+    "x": 12.4,
+    "z": 44.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:01",
+    "min": 10802,
+    "region": "vila",
+    "x": 12.4,
+    "z": 44.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:43",
+    "min": 10784,
+    "region": "vila",
+    "x": 12.4,
+    "z": 44.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:25",
+    "min": 10766,
+    "region": "vila",
+    "x": 2.5,
+    "z": 36.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Navio Brisa da Aurora",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:07",
+    "min": 10748,
+    "region": "vila",
+    "x": -19.9,
+    "z": 26.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Navio Brisa da Aurora",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 10:49",
+    "min": 10730,
+    "region": "vila",
+    "x": -27.8,
+    "z": 23.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 10:31",
+    "min": 10712,
+    "region": "vila",
+    "x": -27.8,
+    "z": 23.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:56",
+    "min": 10676,
+    "region": "vila",
+    "x": -10.7,
+    "z": 8.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Mirante do Poente",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:38",
+    "min": 10658,
+    "region": "vila",
+    "x": 11.5,
+    "z": -2.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Mirante do Poente",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:20",
+    "min": 10640,
+    "region": "vila",
+    "x": 26.1,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:02",
+    "min": 10622,
+    "region": "vila",
+    "x": 26.1,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:43",
+    "min": 10604,
+    "region": "vila",
+    "x": 26.1,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:18",
+    "min": 10578,
+    "region": "vila",
+    "x": 22.4,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "leite",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:00",
+    "min": 10560,
+    "region": "vila",
+    "x": 13.8,
+    "z": 30.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "leite",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:42",
+    "min": 10542,
+    "region": "vila",
+    "x": 12.3,
+    "z": 44.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:23",
+    "min": 10524,
+    "region": "vila",
+    "x": 12.3,
+    "z": 44.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:05",
+    "min": 10506,
+    "region": "vila",
+    "x": 12.3,
+    "z": 44.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:47",
+    "min": 10488,
+    "region": "vila",
+    "x": 2.3,
+    "z": 30.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Navio Brisa da Aurora",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:29",
+    "min": 10470,
+    "region": "vila",
+    "x": -9.4,
+    "z": 9.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Navio Brisa da Aurora",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:11",
+    "min": 10452,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:53",
+    "min": 10434,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:35",
+    "min": 10416,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:31",
+    "min": 10412,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 05:20",
+    "min": 10401,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": "home_icaro",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de Ícaro",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 05:17",
+    "min": 10398,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:59",
+    "min": 10379,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:41",
+    "min": 10361,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:32",
+    "min": 10353,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 04:23",
+    "min": 10343,
+    "region": "vila",
+    "x": -15.1,
+    "z": -3.2,
+    "insideId": "home_icaro",
+    "onShip": false,
+    "act": "descansar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:22",
+    "min": 10342,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": "home_icaro",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de Ícaro",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 04:05",
+    "min": 10325,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 03:47",
+    "min": 10307,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 03:35",
+    "min": 10295,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 03:29",
+    "min": 10289,
+    "region": "vila",
+    "x": -17.4,
+    "z": -3.2,
+    "insideId": "home_icaro",
+    "onShip": false,
+    "act": "descansar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 03:24",
+    "min": 10284,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": "home_icaro",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de Ícaro",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 03:10",
+    "min": 10271,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 02:52",
+    "min": 10253,
+    "region": "vila",
+    "x": -13.8,
+    "z": -3.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   }
+  ],
+  "elara": [
+   {
+    "ts": "Dia 8 · 22:52",
+    "min": 11453,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 22:34",
+    "min": 11435,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 22:16",
+    "min": 11416,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:58",
+    "min": 11398,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:40",
+    "min": 11380,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:22",
+    "min": 11362,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:04",
+    "min": 11344,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:45",
+    "min": 11326,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:27",
+    "min": 11308,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:09",
+    "min": 11290,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:51",
+    "min": 11272,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:33",
+    "min": 11254,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:15",
+    "min": 11235,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:57",
+    "min": 11217,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:39",
+    "min": 11199,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:21",
+    "min": 11181,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:03",
+    "min": 11163,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:44",
+    "min": 11145,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:26",
+    "min": 11127,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:08",
+    "min": 11109,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:50",
+    "min": 11091,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:32",
+    "min": 11073,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:14",
+    "min": 11055,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:56",
+    "min": 11037,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:38",
+    "min": 11019,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:20",
+    "min": 11000,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:02",
+    "min": 10982,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:44",
+    "min": 10964,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:26",
+    "min": 10946,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:08",
+    "min": 10928,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:50",
+    "min": 10910,
+    "region": "vila",
+    "x": -5.5,
+    "z": -3.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "estudar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:32",
+    "min": 10892,
+    "region": "vila",
+    "x": -9.4,
+    "z": -1.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:13",
+    "min": 10874,
+    "region": "vila",
+    "x": -9.4,
+    "z": -1.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:55",
+    "min": 10856,
+    "region": "vila",
+    "x": -6.1,
+    "z": -4,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Poço da Vila",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:37",
+    "min": 10838,
+    "region": "vila",
+    "x": 11.2,
+    "z": -19.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Poço da Vila",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:19",
+    "min": 10820,
+    "region": "vila",
+    "x": 3.9,
+    "z": -21,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:01",
+    "min": 10802,
+    "region": "vila",
+    "x": 5.2,
+    "z": -22,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:43",
+    "min": 10784,
+    "region": "vila",
+    "x": 5.2,
+    "z": -22,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:25",
+    "min": 10766,
+    "region": "vila",
+    "x": 5.2,
+    "z": -22,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:07",
+    "min": 10748,
+    "region": "vila",
+    "x": 5.2,
+    "z": -22,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 10:49",
+    "min": 10730,
+    "region": "vila",
+    "x": 5.2,
+    "z": -22,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 10:31",
+    "min": 10712,
+    "region": "vila",
+    "x": 11,
+    "z": -16.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "plantar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:56",
+    "min": 10676,
+    "region": "vila",
+    "x": -3.8,
+    "z": 2.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:38",
+    "min": 10658,
+    "region": "vila",
+    "x": 3.2,
+    "z": -6.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Fogueira da Praça",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:20",
+    "min": 10640,
+    "region": "vila",
+    "x": 5.1,
+    "z": -22.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:02",
+    "min": 10622,
+    "region": "vila",
+    "x": 5.1,
+    "z": -22.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:55",
+    "min": 10616,
+    "region": "vila",
+    "x": 3.5,
+    "z": -22.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Colheita",
+    "detail": "1× Abóbora",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 08:43",
+    "min": 10604,
+    "region": "vila",
+    "x": 7.6,
+    "z": -21.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "colher",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:18",
+    "min": 10578,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "colher",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:00",
+    "min": 10560,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:42",
+    "min": 10542,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:30",
+    "min": 10530,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Compra",
+    "detail": "1× Lanterna",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 07:23",
+    "min": 10524,
+    "region": "vila",
+    "x": 0.1,
+    "z": 6.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "comprar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:05",
+    "min": 10506,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:47",
+    "min": 10488,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:29",
+    "min": 10470,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:11",
+    "min": 10452,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:53",
+    "min": 10434,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:35",
+    "min": 10416,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:32",
+    "min": 10412,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 05:21",
+    "min": 10401,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": "home_elara",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de Elara",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 05:17",
+    "min": 10398,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:59",
+    "min": 10379,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:41",
+    "min": 10361,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:33",
+    "min": 10353,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 04:23",
+    "min": 10343,
+    "region": "vila",
+    "x": 5.2,
+    "z": -10.9,
+    "insideId": "home_elara",
+    "onShip": false,
+    "act": "descansar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:22",
+    "min": 10342,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": "home_elara",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de Elara",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 04:05",
+    "min": 10325,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 03:47",
+    "min": 10307,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 03:35",
+    "min": 10296,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 03:29",
+    "min": 10289,
+    "region": "vila",
+    "x": 5.2,
+    "z": -13.3,
+    "insideId": "home_elara",
+    "onShip": false,
+    "act": "descansar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 03:24",
+    "min": 10285,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": "home_elara",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de Elara",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 03:10",
+    "min": 10271,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 02:52",
+    "min": 10253,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 02:37",
+    "min": 10237,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 02:34",
+    "min": 10235,
+    "region": "vila",
+    "x": 5.5,
+    "z": -12.1,
+    "insideId": "home_elara",
+    "onShip": false,
+    "act": "descansar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 02:26",
+    "min": 10226,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": "home_elara",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de Elara",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 02:16",
+    "min": 10217,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 01:58",
+    "min": 10199,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 01:40",
+    "min": 10181,
+    "region": "vila",
+    "x": 5.2,
+    "z": -9.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   }
+  ],
+  "lara": [
+   {
+    "ts": "Dia 8 · 22:52",
+    "min": 11453,
+    "region": "vila",
+    "x": -3.8,
+    "z": 2.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 22:34",
+    "min": 11435,
+    "region": "vila",
+    "x": -3.8,
+    "z": 2.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 22:16",
+    "min": 11416,
+    "region": "vila",
+    "x": -9.4,
+    "z": -1.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:58",
+    "min": 11398,
+    "region": "vila",
+    "x": -9.4,
+    "z": -1.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:40",
+    "min": 11380,
+    "region": "vila",
+    "x": -3.5,
+    "z": 3.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:22",
+    "min": 11362,
+    "region": "vila",
+    "x": -3.5,
+    "z": 3.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:10",
+    "min": 11350,
+    "region": "vila",
+    "x": -3.5,
+    "z": 3.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Vila Aurora",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 21:04",
+    "min": 11344,
+    "region": "bosque",
+    "x": 16.6,
+    "z": -3.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:45",
+    "min": 11326,
+    "region": "bosque",
+    "x": 10.1,
+    "z": -8.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:27",
+    "min": 11308,
+    "region": "bosque",
+    "x": 17.3,
+    "z": -0.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:09",
+    "min": 11290,
+    "region": "bosque",
+    "x": 17.3,
+    "z": -0.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:05",
+    "min": 11285,
+    "region": "bosque",
+    "x": 17.3,
+    "z": -0.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Bosque Antigo",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 19:51",
+    "min": 11272,
+    "region": "vila",
+    "x": -14.4,
+    "z": -6.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:33",
+    "min": 11254,
+    "region": "vila",
+    "x": -3.9,
+    "z": 3.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:15",
+    "min": 11235,
+    "region": "vila",
+    "x": -3.9,
+    "z": 3.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:11",
+    "min": 11231,
+    "region": "vila",
+    "x": -3.9,
+    "z": 3.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Vila Aurora",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 18:57",
+    "min": 11217,
+    "region": "cachoeira",
+    "x": 1,
+    "z": 14.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:39",
+    "min": 11199,
+    "region": "cachoeira",
+    "x": 1,
+    "z": 14.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:38",
+    "min": 11198,
+    "region": "cachoeira",
+    "x": 1,
+    "z": 14.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Cachoeira do Véu",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 18:21",
+    "min": 11181,
+    "region": "vila",
+    "x": 6.8,
+    "z": -4,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:03",
+    "min": 11163,
+    "region": "vila",
+    "x": -3.7,
+    "z": 4.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:44",
+    "min": 11145,
+    "region": "vila",
+    "x": -3.7,
+    "z": 4.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:30",
+    "min": 11130,
+    "region": "vila",
+    "x": -3.7,
+    "z": 4.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Vila Aurora",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 17:26",
+    "min": 11127,
+    "region": "cachoeira",
+    "x": 0.5,
+    "z": 15.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:08",
+    "min": 11109,
+    "region": "cachoeira",
+    "x": 0.4,
+    "z": 13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:50",
+    "min": 11091,
+    "region": "cachoeira",
+    "x": 0.4,
+    "z": 13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:37",
+    "min": 11077,
+    "region": "cachoeira",
+    "x": 0.4,
+    "z": 13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Cachoeira do Véu",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 16:32",
+    "min": 11073,
+    "region": "vila",
+    "x": 19.1,
+    "z": -15.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:14",
+    "min": 11055,
+    "region": "vila",
+    "x": 1.4,
+    "z": -1.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:56",
+    "min": 11037,
+    "region": "vila",
+    "x": -3.9,
+    "z": 2.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:38",
+    "min": 11019,
+    "region": "vila",
+    "x": -3.9,
+    "z": 2.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:20",
+    "min": 11000,
+    "region": "vila",
+    "x": -5.3,
+    "z": 1.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Fogueira da Praça",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:02",
+    "min": 10982,
+    "region": "vila",
+    "x": -9.4,
+    "z": -1.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:44",
+    "min": 10964,
+    "region": "vila",
+    "x": -9.4,
+    "z": -1.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:26",
+    "min": 10946,
+    "region": "vila",
+    "x": -7.3,
+    "z": 0.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Poço da Vila",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:08",
+    "min": 10928,
+    "region": "vila",
+    "x": -4.4,
+    "z": 3.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:50",
+    "min": 10910,
+    "region": "vila",
+    "x": -4.4,
+    "z": 3.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:36",
+    "min": 10896,
+    "region": "vila",
+    "x": -4.4,
+    "z": 3.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Vila Aurora",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 13:32",
+    "min": 10892,
+    "region": "bosque",
+    "x": 18.9,
+    "z": 3.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:13",
+    "min": 10874,
+    "region": "bosque",
+    "x": 12.2,
+    "z": 8.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:55",
+    "min": 10856,
+    "region": "bosque",
+    "x": 12.2,
+    "z": 8.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:38",
+    "min": 10838,
+    "region": "bosque",
+    "x": 12.2,
+    "z": 8.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Coleta",
+    "detail": "3× Framboesas",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 12:37",
+    "min": 10838,
+    "region": "bosque",
+    "x": 12.2,
+    "z": 8.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "coletar",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:22",
+    "min": 10822,
+    "region": "bosque",
+    "x": 16.9,
+    "z": 2.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Descoberta",
+    "detail": "Abrigo do Bosque",
+    "kind": "discovery"
+   },
+   {
+    "ts": "Dia 8 · 12:19",
+    "min": 10820,
+    "region": "bosque",
+    "x": 18.4,
+    "z": 0.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:01",
+    "min": 10802,
+    "region": "bosque",
+    "x": 18.4,
+    "z": 0.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:43",
+    "min": 10784,
+    "region": "bosque",
+    "x": 18.4,
+    "z": 0.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:32",
+    "min": 10773,
+    "region": "bosque",
+    "x": 18.4,
+    "z": 0.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Bosque Antigo",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 11:25",
+    "min": 10766,
+    "region": "vila",
+    "x": -19.6,
+    "z": -11.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:07",
+    "min": 10748,
+    "region": "vila",
+    "x": -3.2,
+    "z": 4.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 10:49",
+    "min": 10730,
+    "region": "vila",
+    "x": -3.2,
+    "z": 4.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 10:31",
+    "min": 10712,
+    "region": "vila",
+    "x": -3.2,
+    "z": 4.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 10:21",
+    "min": 10702,
+    "region": "vila",
+    "x": -3.2,
+    "z": 4.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Vila Aurora",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 09:56",
+    "min": 10676,
+    "region": "cachoeira",
+    "x": 0.2,
+    "z": 9.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "banhar",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:38",
+    "min": 10658,
+    "region": "cachoeira",
+    "x": 0.1,
+    "z": 14.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:20",
+    "min": 10640,
+    "region": "cachoeira",
+    "x": 0.1,
+    "z": 14.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Cachoeira do Véu",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:02",
+    "min": 10622,
+    "region": "cachoeira",
+    "x": 0.1,
+    "z": 14.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Cachoeira do Véu",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 09:02",
+    "min": 10622,
+    "region": "vila",
+    "x": 22.2,
+    "z": -19.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:43",
+    "min": 10604,
+    "region": "vila",
+    "x": 2.7,
+    "z": -11.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:18",
+    "min": 10578,
+    "region": "vila",
+    "x": -21.7,
+    "z": -10.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:00",
+    "min": 10560,
+    "region": "vila",
+    "x": -21.7,
+    "z": -10.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:42",
+    "min": 10542,
+    "region": "vila",
+    "x": -21.7,
+    "z": -10.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:23",
+    "min": 10524,
+    "region": "vila",
+    "x": -21.7,
+    "z": -10.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:05",
+    "min": 10506,
+    "region": "vila",
+    "x": -29.8,
+    "z": -16.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:47",
+    "min": 10488,
+    "region": "vila",
+    "x": -29.8,
+    "z": -16.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:29",
+    "min": 10470,
+    "region": "vila",
+    "x": -29.8,
+    "z": -16.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:11",
+    "min": 10452,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:53",
+    "min": 10434,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:35",
+    "min": 10416,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:32",
+    "min": 10412,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 05:21",
+    "min": 10401,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": "home_lara",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de Lara",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 05:17",
+    "min": 10398,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:59",
+    "min": 10379,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:41",
+    "min": 10361,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:33",
+    "min": 10353,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 04:23",
+    "min": 10343,
+    "region": "vila",
+    "x": -22.8,
+    "z": -11.1,
+    "insideId": "home_lara",
+    "onShip": false,
+    "act": "descansar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:22",
+    "min": 10342,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": "home_lara",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de Lara",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 04:05",
+    "min": 10325,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 03:47",
+    "min": 10307,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 03:35",
+    "min": 10296,
+    "region": "vila",
+    "x": -21.9,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   }
+  ],
+  "maria": [
+   {
+    "ts": "Dia 8 · 22:52",
+    "min": 11453,
+    "region": "vila",
+    "x": -4.4,
+    "z": 3.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 22:34",
+    "min": 11435,
+    "region": "vila",
+    "x": -4.4,
+    "z": 3.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 22:30",
+    "min": 11431,
+    "region": "vila",
+    "x": -4.4,
+    "z": 3.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Vila Aurora",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 22:16",
+    "min": 11416,
+    "region": "bosque",
+    "x": 4,
+    "z": -4.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:58",
+    "min": 11398,
+    "region": "bosque",
+    "x": -6.9,
+    "z": -6.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:40",
+    "min": 11380,
+    "region": "bosque",
+    "x": -6.9,
+    "z": -6.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:36",
+    "min": 11376,
+    "region": "bosque",
+    "x": -6.9,
+    "z": -6.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Coleta",
+    "detail": "1× Cogumelo",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 21:22",
+    "min": 11362,
+    "region": "bosque",
+    "x": -10.6,
+    "z": -9.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "coletar",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:04",
+    "min": 11344,
+    "region": "bosque",
+    "x": -12.3,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:45",
+    "min": 11326,
+    "region": "bosque",
+    "x": -12.3,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "comer",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:27",
+    "min": 11308,
+    "region": "bosque",
+    "x": -12.3,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:12",
+    "min": 11293,
+    "region": "bosque",
+    "x": -12.3,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Coleta",
+    "detail": "3× Madeira",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 20:09",
+    "min": 11290,
+    "region": "bosque",
+    "x": -12.3,
+    "z": -10.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "coletar",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:51",
+    "min": 11272,
+    "region": "bosque",
+    "x": -4.9,
+    "z": -10.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:33",
+    "min": 11254,
+    "region": "bosque",
+    "x": -4.9,
+    "z": -10.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:27",
+    "min": 11247,
+    "region": "bosque",
+    "x": -4.9,
+    "z": -10.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Coleta",
+    "detail": "2× Framboesas",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 19:15",
+    "min": 11235,
+    "region": "bosque",
+    "x": -2.5,
+    "z": -9.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "coletar",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:15",
+    "min": 11235,
+    "region": "bosque",
+    "x": -2.3,
+    "z": -9.2,
+    "insideId": null,
+    "onShip": false,
+    "act": "Descoberta",
+    "detail": "Ruínas Antigas",
+    "kind": "discovery"
+   },
+   {
+    "ts": "Dia 8 · 18:57",
+    "min": 11217,
+    "region": "bosque",
+    "x": 5.1,
+    "z": -4.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:39",
+    "min": 11200,
+    "region": "bosque",
+    "x": 5.1,
+    "z": -4.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Coleta",
+    "detail": "2× Cogumelo",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 18:39",
+    "min": 11199,
+    "region": "bosque",
+    "x": 5.1,
+    "z": -4.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "coletar",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:25",
+    "min": 11185,
+    "region": "bosque",
+    "x": 10.1,
+    "z": -8.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Descoberta",
+    "detail": "Árvore Anciã",
+    "kind": "discovery"
+   },
+   {
+    "ts": "Dia 8 · 18:21",
+    "min": 11181,
+    "region": "bosque",
+    "x": 10.1,
+    "z": -8.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:03",
+    "min": 11163,
+    "region": "bosque",
+    "x": 10.1,
+    "z": -8.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:51",
+    "min": 11152,
+    "region": "bosque",
+    "x": 10.1,
+    "z": -8.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Coleta",
+    "detail": "2× Framboesas",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 17:44",
+    "min": 11145,
+    "region": "bosque",
+    "x": 10.1,
+    "z": -8.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "coletar",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:26",
+    "min": 11127,
+    "region": "bosque",
+    "x": 17.7,
+    "z": 0.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:08",
+    "min": 11109,
+    "region": "bosque",
+    "x": 17.7,
+    "z": 0.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:50",
+    "min": 11091,
+    "region": "bosque",
+    "x": 17.7,
+    "z": 0.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:45",
+    "min": 11085,
+    "region": "bosque",
+    "x": 17.7,
+    "z": 0.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Bosque Antigo",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 16:32",
+    "min": 11073,
+    "region": "vila",
+    "x": -14.9,
+    "z": -6.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:14",
+    "min": 11055,
+    "region": "vila",
+    "x": -5,
+    "z": 4.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:56",
+    "min": 11037,
+    "region": "vila",
+    "x": -5,
+    "z": 4.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:38",
+    "min": 11019,
+    "region": "vila",
+    "x": -5,
+    "z": 4.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:33",
+    "min": 11014,
+    "region": "vila",
+    "x": -5,
+    "z": 4.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Vila Aurora",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 15:20",
+    "min": 11000,
+    "region": "bosque",
+    "x": 18.2,
+    "z": 0.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:02",
+    "min": 10982,
+    "region": "bosque",
+    "x": 18.2,
+    "z": 0.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:44",
+    "min": 10964,
+    "region": "bosque",
+    "x": 18.2,
+    "z": 0.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:42",
+    "min": 10962,
+    "region": "bosque",
+    "x": 18.2,
+    "z": 0.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Bosque Antigo",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 14:26",
+    "min": 10946,
+    "region": "vila",
+    "x": -11.5,
+    "z": -2.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:08",
+    "min": 10928,
+    "region": "vila",
+    "x": -4.1,
+    "z": 4.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:50",
+    "min": 10910,
+    "region": "vila",
+    "x": -4.1,
+    "z": 4.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:32",
+    "min": 10892,
+    "region": "vila",
+    "x": -4.1,
+    "z": 4.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:31",
+    "min": 10891,
+    "region": "vila",
+    "x": -4.1,
+    "z": 4.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Vila Aurora",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 13:13",
+    "min": 10874,
+    "region": "bosque",
+    "x": 17.7,
+    "z": 0.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:55",
+    "min": 10856,
+    "region": "bosque",
+    "x": 17.7,
+    "z": 0.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:39",
+    "min": 10839,
+    "region": "bosque",
+    "x": 17.7,
+    "z": 0.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Bosque Antigo",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 12:37",
+    "min": 10838,
+    "region": "vila",
+    "x": -25.1,
+    "z": -17.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:19",
+    "min": 10820,
+    "region": "vila",
+    "x": -7.7,
+    "z": 0.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:01",
+    "min": 10802,
+    "region": "vila",
+    "x": -3.7,
+    "z": 4.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:43",
+    "min": 10784,
+    "region": "vila",
+    "x": -3.7,
+    "z": 4.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:28",
+    "min": 10768,
+    "region": "vila",
+    "x": -3.7,
+    "z": 4.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Vila Aurora",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 11:25",
+    "min": 10766,
+    "region": "bosque",
+    "x": 20.1,
+    "z": -0.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:07",
+    "min": 10748,
+    "region": "bosque",
+    "x": 17.7,
+    "z": -0.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 10:49",
+    "min": 10730,
+    "region": "bosque",
+    "x": 17.7,
+    "z": -0.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Bosque Antigo",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 10:36",
+    "min": 10716,
+    "region": "bosque",
+    "x": 17.7,
+    "z": -0.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Bosque Antigo",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 10:31",
+    "min": 10712,
+    "region": "vila",
+    "x": -21.7,
+    "z": -14,
+    "insideId": null,
+    "onShip": false,
+    "act": "viajar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:56",
+    "min": 10676,
+    "region": "vila",
+    "x": -3.8,
+    "z": 2.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:38",
+    "min": 10658,
+    "region": "vila",
+    "x": 12.6,
+    "z": -14.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Fogueira da Praça",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:20",
+    "min": 10640,
+    "region": "vila",
+    "x": 18.1,
+    "z": -22.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:02",
+    "min": 10622,
+    "region": "vila",
+    "x": 18.1,
+    "z": -22.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:43",
+    "min": 10604,
+    "region": "vila",
+    "x": 18.1,
+    "z": -22.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "ovos",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:21",
+    "min": 10581,
+    "region": "vila",
+    "x": 11.6,
+    "z": -5.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Dourado",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 08:18",
+    "min": 10578,
+    "region": "vila",
+    "x": 11.6,
+    "z": -5.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:00",
+    "min": 10560,
+    "region": "vila",
+    "x": 12,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:42",
+    "min": 10542,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:23",
+    "min": 10524,
+    "region": "vila",
+    "x": 4.4,
+    "z": 0.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "comprar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:05",
+    "min": 10506,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:47",
+    "min": 10488,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:29",
+    "min": 10470,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:11",
+    "min": 10452,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:53",
+    "min": 10434,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:35",
+    "min": 10416,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:32",
+    "min": 10412,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 05:21",
+    "min": 10401,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": "home_maria",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de Maria",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 05:17",
+    "min": 10398,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:59",
+    "min": 10379,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:41",
+    "min": 10361,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:33",
+    "min": 10353,
+    "region": "vila",
+    "x": 13.2,
+    "z": -13.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 04:23",
+    "min": 10343,
+    "region": "vila",
+    "x": 13.2,
+    "z": -14.9,
+    "insideId": "home_maria",
+    "onShip": false,
+    "act": "descansar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   }
+  ],
+  "joao": [
+   {
+    "ts": "Dia 8 · 22:52",
+    "min": 11453,
+    "region": "praia",
+    "x": 2.2,
+    "z": 7.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 22:43",
+    "min": 11443,
+    "region": "praia",
+    "x": 2.2,
+    "z": 7.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Peixe-prata",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 22:34",
+    "min": 11435,
+    "region": "praia",
+    "x": 2.2,
+    "z": 7.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 22:16",
+    "min": 11416,
+    "region": "praia",
+    "x": 2.2,
+    "z": 7.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:58",
+    "min": 11398,
+    "region": "praia",
+    "x": 2.2,
+    "z": 7.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:51",
+    "min": 11391,
+    "region": "praia",
+    "x": 2.2,
+    "z": 7.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Peixe-prata",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 21:40",
+    "min": 11380,
+    "region": "praia",
+    "x": 2.2,
+    "z": 7.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:22",
+    "min": 11362,
+    "region": "praia",
+    "x": 8.1,
+    "z": 8.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 21:04",
+    "min": 11344,
+    "region": "praia",
+    "x": 8.1,
+    "z": 8.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:45",
+    "min": 11326,
+    "region": "praia",
+    "x": 8.1,
+    "z": 8.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "investigar",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:45",
+    "min": 11325,
+    "region": "praia",
+    "x": 8.1,
+    "z": 8.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Investigando",
+    "detail": "Pegadas na Maré",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 20:27",
+    "min": 11308,
+    "region": "praia",
+    "x": 2.1,
+    "z": 7.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 20:09",
+    "min": 11290,
+    "region": "praia",
+    "x": 2.1,
+    "z": 7.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "banhar",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:52",
+    "min": 11273,
+    "region": "praia",
+    "x": -2.2,
+    "z": 1.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Descoberta",
+    "detail": "Recife dos Corais",
+    "kind": "discovery"
+   },
+   {
+    "ts": "Dia 8 · 19:51",
+    "min": 11272,
+    "region": "praia",
+    "x": -3.2,
+    "z": 0.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "banhar",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:33",
+    "min": 11254,
+    "region": "praia",
+    "x": -4.9,
+    "z": -1.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 19:15",
+    "min": 11235,
+    "region": "praia",
+    "x": -4.9,
+    "z": -1.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "sentar",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:57",
+    "min": 11217,
+    "region": "praia",
+    "x": -5.2,
+    "z": -7.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "sentar",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:39",
+    "min": 11199,
+    "region": "praia",
+    "x": -5.7,
+    "z": -11.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:26",
+    "min": 11186,
+    "region": "praia",
+    "x": -5.7,
+    "z": -11.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Coleta",
+    "detail": "3× Madeira",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 18:21",
+    "min": 11181,
+    "region": "praia",
+    "x": -5.7,
+    "z": -11.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "coletar",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 18:03",
+    "min": 11163,
+    "region": "praia",
+    "x": -0.2,
+    "z": -18.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:44",
+    "min": 11145,
+    "region": "praia",
+    "x": -0.2,
+    "z": -18.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:26",
+    "min": 11127,
+    "region": "praia",
+    "x": -0.2,
+    "z": -18.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Praia dos Corais",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 17:25",
+    "min": 11125,
+    "region": "praia",
+    "x": -0.2,
+    "z": -18.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "Chegou",
+    "detail": "Praia dos Corais",
+    "kind": "travel"
+   },
+   {
+    "ts": "Dia 8 · 17:08",
+    "min": 11109,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:50",
+    "min": 11091,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:32",
+    "min": 11073,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 16:14",
+    "min": 11055,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:56",
+    "min": 11037,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:38",
+    "min": 11019,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:30",
+    "min": 11010,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Peixe-prata",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 15:20",
+    "min": 11000,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.5,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 15:02",
+    "min": 10982,
+    "region": "vila",
+    "x": 12.5,
+    "z": 35.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:44",
+    "min": 10964,
+    "region": "vila",
+    "x": 22.5,
+    "z": 14.1,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:26",
+    "min": 10946,
+    "region": "vila",
+    "x": 18.7,
+    "z": -7.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 14:08",
+    "min": 10928,
+    "region": "vila",
+    "x": 18.7,
+    "z": -7.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:50",
+    "min": 10910,
+    "region": "vila",
+    "x": 18.7,
+    "z": -7.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:32",
+    "min": 10892,
+    "region": "vila",
+    "x": 21.8,
+    "z": 2.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Casa de João",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 13:13",
+    "min": 10874,
+    "region": "vila",
+    "x": 15.3,
+    "z": 24.8,
+    "insideId": null,
+    "onShip": false,
+    "act": "ir a Casa de João",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:55",
+    "min": 10856,
+    "region": "vila",
+    "x": 10.2,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:37",
+    "min": 10838,
+    "region": "vila",
+    "x": 10.2,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:19",
+    "min": 10820,
+    "region": "vila",
+    "x": 10.2,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 12:10",
+    "min": 10810,
+    "region": "vila",
+    "x": 10.2,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Dourado",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 12:01",
+    "min": 10802,
+    "region": "vila",
+    "x": 10.2,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:43",
+    "min": 10784,
+    "region": "vila",
+    "x": 10.2,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:25",
+    "min": 10766,
+    "region": "vila",
+    "x": 10.2,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:07",
+    "min": 10748,
+    "region": "vila",
+    "x": 10.2,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 11:03",
+    "min": 10744,
+    "region": "vila",
+    "x": 10.2,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Dourado",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 10:49",
+    "min": 10730,
+    "region": "vila",
+    "x": 10.2,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 10:31",
+    "min": 10712,
+    "region": "vila",
+    "x": 7.2,
+    "z": 29.3,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:56",
+    "min": 10676,
+    "region": "vila",
+    "x": 7.2,
+    "z": 8.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:49",
+    "min": 10670,
+    "region": "vila",
+    "x": 7.2,
+    "z": 8.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Peixe-prata",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 09:38",
+    "min": 10658,
+    "region": "vila",
+    "x": 7.2,
+    "z": 8.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:20",
+    "min": 10640,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 09:02",
+    "min": 10622,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:43",
+    "min": 10604,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:40",
+    "min": 10600,
+    "region": "vila",
+    "x": -0.5,
+    "z": 8.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Venda",
+    "detail": "4× Peixe-prata, 3× Dourado",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 08:18",
+    "min": 10578,
+    "region": "vila",
+    "x": 6.7,
+    "z": 25.9,
+    "insideId": null,
+    "onShip": false,
+    "act": "vender",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 08:00",
+    "min": 10560,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:42",
+    "min": 10542,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:23",
+    "min": 10524,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 07:15",
+    "min": 10516,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "Pesca",
+    "detail": "Peixe-prata",
+    "kind": "action"
+   },
+   {
+    "ts": "Dia 8 · 07:05",
+    "min": 10506,
+    "region": "vila",
+    "x": 10.3,
+    "z": 45.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:47",
+    "min": 10488,
+    "region": "vila",
+    "x": 12.7,
+    "z": 34.7,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:29",
+    "min": 10470,
+    "region": "vila",
+    "x": 22.5,
+    "z": 13.4,
+    "insideId": null,
+    "onShip": false,
+    "act": "pescar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 06:11",
+    "min": 10452,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:53",
+    "min": 10434,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:35",
+    "min": 10416,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:26",
+    "min": 10406,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 05:17",
+    "min": 10398,
+    "region": "vila",
+    "x": 20.9,
+    "z": -8,
+    "insideId": "home_joao",
+    "onShip": false,
+    "act": "descansar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 05:15",
+    "min": 10395,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": "home_joao",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de João",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 04:59",
+    "min": 10379,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:41",
+    "min": 10361,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:27",
+    "min": 10347,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 04:23",
+    "min": 10343,
+    "region": "vila",
+    "x": 21.9,
+    "z": -8.5,
+    "insideId": "home_joao",
+    "onShip": false,
+    "act": "descansar",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 04:16",
+    "min": 10336,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": "home_joao",
+    "onShip": false,
+    "act": "Entrou",
+    "detail": "Casa de João",
+    "kind": "interior"
+   },
+   {
+    "ts": "Dia 8 · 04:05",
+    "min": 10325,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 03:47",
+    "min": 10307,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Circulando",
+    "detail": "Vila Aurora",
+    "kind": "move"
+   },
+   {
+    "ts": "Dia 8 · 03:29",
+    "min": 10290,
+    "region": "vila",
+    "x": 18.8,
+    "z": -7.6,
+    "insideId": null,
+    "onShip": false,
+    "act": "Acordou",
+    "detail": "Energia 100%",
+    "kind": "interior"
+   }
+  ]
+ },
+ "ship": {
+  "name": "Brisa da Aurora",
+  "owned": false,
+  "method": null,
+  "stage": 0,
+  "buildProg": 0,
+  "hull": 100,
+  "speedLvl": 1,
+  "cargoCap": 14,
+  "cargo": {},
+  "region": "vila",
+  "x": 12.6,
+  "z": 44.5,
+  "heading": 0,
+  "speed": 0,
+  "anchorAt": "porto_aurora",
+  "site": "porto_aurora",
+  "upgrades": [],
+  "crew": []
+ },
+ "seaWeather": "calmo",
+ "coop": 0,
+ "milk": false,
+ "events": [
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 22:43"
+  },
+  {
+   "type": "pesca",
+   "text": "Ícaro pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 22:29"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 21:51"
+  },
+  {
+   "type": "pesca",
+   "text": "Ícaro pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 21:37"
+  },
+  {
+   "type": "coleta",
+   "text": "Maria coletou 1× Cogumelo.",
+   "ic": "🍄",
+   "ts": "Dia 8 · 21:36"
+  },
+  {
+   "type": "investigacao",
+   "text": "João investigou Pegadas na Maré e registrou vestígios.",
+   "ic": "🔎",
+   "ts": "Dia 8 · 20:55"
+  },
+  {
+   "type": "vida",
+   "text": "Maria comeu Dourado.",
+   "ic": "🐠",
+   "ts": "Dia 8 · 20:49"
+  },
+  {
+   "type": "pesca",
+   "text": "Ícaro pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 20:47"
+  },
+  {
+   "type": "coleta",
+   "text": "Maria coletou 3× Madeira.",
+   "ic": "🪵",
+   "ts": "Dia 8 · 20:12"
+  },
+  {
+   "type": "vida",
+   "text": "João se banhou.",
+   "ic": "🌊",
+   "ts": "Dia 8 · 20:10"
+  },
+  {
+   "type": "perigo",
+   "text": "O Lobo das Sombras rosnou para Lara, que recuou.",
+   "ic": "wolf",
+   "ts": "Dia 8 · 19:59"
+  },
+  {
+   "type": "pesca",
+   "text": "Ícaro pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 19:58"
+  },
+  {
+   "type": "descoberta",
+   "text": "João revelou a área \"Recife dos Corais\" em Praia dos Corais.",
+   "ic": "🧭",
+   "ts": "Dia 8 · 19:52"
+  },
+  {
+   "type": "coleta",
+   "text": "Maria coletou 2× Framboesas.",
+   "ic": "🍓",
+   "ts": "Dia 8 · 19:27"
+  },
+  {
+   "type": "descoberta",
+   "text": "Maria revelou a área \"Ruínas Antigas\" em Bosque Antigo.",
+   "ic": "🧭",
+   "ts": "Dia 8 · 19:15"
+  },
+  {
+   "type": "pesca",
+   "text": "Ícaro pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 19:10"
+  },
+  {
+   "type": "mundo",
+   "text": "A aurora dança sobre a ilha.",
+   "ic": "🌌",
+   "ts": "Dia 8 · 19:02"
+  },
+  {
+   "type": "coleta",
+   "text": "Maria coletou 2× Cogumelo.",
+   "ic": "🍄",
+   "ts": "Dia 8 · 18:39"
+  },
+  {
+   "type": "coleta",
+   "text": "João coletou 3× Madeira.",
+   "ic": "🪵",
+   "ts": "Dia 8 · 18:26"
+  },
+  {
+   "type": "descoberta",
+   "text": "Maria revelou a área \"Árvore Anciã\" em Bosque Antigo.",
+   "ic": "🧭",
+   "ts": "Dia 8 · 18:25"
+  },
+  {
+   "type": "pesca",
+   "text": "Ícaro pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 18:22"
+  },
+  {
+   "type": "coleta",
+   "text": "Maria coletou 2× Framboesas.",
+   "ic": "🍓",
+   "ts": "Dia 8 · 17:51"
+  },
+  {
+   "type": "pesca",
+   "text": "Ícaro pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 17:15"
+  },
+  {
+   "type": "perigo",
+   "text": "O Lobo das Sombras rosnou para Lara, que recuou.",
+   "ic": "wolf",
+   "ts": "Dia 8 · 16:30"
+  },
+  {
+   "type": "vida",
+   "text": "João comeu Dourado.",
+   "ic": "🐠",
+   "ts": "Dia 8 · 16:25"
+  },
+  {
+   "type": "vida",
+   "text": "Ícaro se banhou.",
+   "ic": "🌊",
+   "ts": "Dia 8 · 16:08"
+  },
+  {
+   "type": "missao",
+   "text": "Descoberta em \"Caverna dos Mortos\": Câmara selada aberta: inscrições antigas ligam o Lobo das Sombras à guarda do subsolo.",
+   "ic": "🔎",
+   "ts": "Dia 8 · 15:38"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 15:30"
+  },
+  {
+   "type": "vida",
+   "text": "Ícaro comeu Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 13:50"
+  },
+  {
+   "type": "coleta",
+   "text": "Lara coletou 3× Framboesas.",
+   "ic": "🍓",
+   "ts": "Dia 8 · 12:38"
+  },
+  {
+   "type": "descoberta",
+   "text": "Lara revelou a área \"Abrigo do Bosque\" em Bosque Antigo.",
+   "ic": "🧭",
+   "ts": "Dia 8 · 12:22"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 12:10"
+  },
+  {
+   "type": "perigo",
+   "text": "O Lobo das Sombras rosnou para Elara, que recuou.",
+   "ic": "wolf",
+   "ts": "Dia 8 · 12:04"
+  },
+  {
+   "type": "cultivo",
+   "text": "Elara regou Abóbora.",
+   "ic": "💧",
+   "ts": "Dia 8 · 11:42"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 11:03"
+  },
+  {
+   "type": "cultivo",
+   "text": "Elara plantou Abóbora.",
+   "ic": "🌱",
+   "ts": "Dia 8 · 10:47"
+  },
+  {
+   "type": "perigo",
+   "text": "O Lobo das Sombras rosnou para Elara, que recuou.",
+   "ic": "wolf",
+   "ts": "Dia 8 · 10:45"
+  },
+  {
+   "type": "vida",
+   "text": "Lara se banhou.",
+   "ic": "🌊",
+   "ts": "Dia 8 · 10:03"
+  },
+  {
+   "type": "missao",
+   "text": "Maria avaliou os riscos e aceitou: \"Sobrevivência na Floresta\" (280✦).",
+   "ic": "🎯",
+   "ts": "Dia 8 · 09:56"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 09:49"
+  },
+  {
+   "type": "perigo",
+   "text": "O Lobo das Sombras rosnou para Elara, que recuou.",
+   "ic": "wolf",
+   "ts": "Dia 8 · 08:57"
+  },
+  {
+   "type": "colheita",
+   "text": "Elara colheu 1× Abóbora.",
+   "ic": "🎃",
+   "ts": "Dia 8 · 08:55"
+  },
+  {
+   "type": "coleta",
+   "text": "Maria recolheu 2 ovos.",
+   "ic": "🥚",
+   "ts": "Dia 8 · 08:46"
+  },
+  {
+   "type": "coleta",
+   "text": "Ícaro ordenhou Malhada.",
+   "ic": "🥛",
+   "ts": "Dia 8 · 08:41"
+  },
+  {
+   "type": "economia",
+   "text": "João vendeu 4× Peixe-prata, 3× Dourado.",
+   "ic": "🪙",
+   "ts": "Dia 8 · 08:40"
+  },
+  {
+   "type": "pesca",
+   "text": "Maria pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 08:21"
+  },
+  {
+   "type": "vida",
+   "text": "Lara comeu Dourado.",
+   "ic": "🐠",
+   "ts": "Dia 8 · 08:16"
+  },
+  {
+   "type": "economia",
+   "text": "Elara comprou 1× Lanterna.",
+   "ic": "🪙",
+   "ts": "Dia 8 · 07:30"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 07:15"
+  },
+  {
+   "type": "vida",
+   "text": "Maria comeu Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 8 · 06:28"
+  },
+  {
+   "type": "vida",
+   "text": "Elara comeu Abóbora.",
+   "ic": "🎃",
+   "ts": "Dia 8 · 06:28"
+  },
+  {
+   "type": "vida",
+   "text": "Maria descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 05:32"
+  },
+  {
+   "type": "vida",
+   "text": "Lara descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 05:32"
+  },
+  {
+   "type": "vida",
+   "text": "Elara descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 05:32"
+  },
+  {
+   "type": "vida",
+   "text": "Ícaro descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 05:31"
+  },
+  {
+   "type": "vida",
+   "text": "João descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 05:26"
+  },
+  {
+   "type": "vida",
+   "text": "Maria descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 04:33"
+  },
+  {
+   "type": "vida",
+   "text": "Lara descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 04:33"
+  },
+  {
+   "type": "vida",
+   "text": "Elara descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 04:33"
+  },
+  {
+   "type": "vida",
+   "text": "Ícaro descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 04:32"
+  },
+  {
+   "type": "vida",
+   "text": "João descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 04:27"
+  },
+  {
+   "type": "vida",
+   "text": "Maria descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 03:35"
+  },
+  {
+   "type": "vida",
+   "text": "Lara descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 03:35"
+  },
+  {
+   "type": "vida",
+   "text": "Elara descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 03:35"
+  },
+  {
+   "type": "vida",
+   "text": "Ícaro descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 03:35"
+  },
+  {
+   "type": "vida",
+   "text": "João descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 03:29"
+  },
+  {
+   "type": "vida",
+   "text": "Maria descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 02:37"
+  },
+  {
+   "type": "vida",
+   "text": "Lara descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 02:37"
+  },
+  {
+   "type": "vida",
+   "text": "Elara descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 02:37"
+  },
+  {
+   "type": "vida",
+   "text": "Ícaro descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 02:37"
+  },
+  {
+   "type": "vida",
+   "text": "João descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 02:32"
+  },
+  {
+   "type": "vida",
+   "text": "Maria descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 01:38"
+  },
+  {
+   "type": "vida",
+   "text": "Lara descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 01:38"
+  },
+  {
+   "type": "vida",
+   "text": "Elara descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 01:38"
+  },
+  {
+   "type": "vida",
+   "text": "Ícaro descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 01:38"
+  },
+  {
+   "type": "vida",
+   "text": "João descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 01:33"
+  },
+  {
+   "type": "mundo",
+   "text": "A aurora dança sobre a ilha.",
+   "ic": "🌌",
+   "ts": "Dia 8 · 01:30"
+  },
+  {
+   "type": "vida",
+   "text": "João descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 00:59"
+  },
+  {
+   "type": "mundo",
+   "text": "A aurora dança sobre a ilha.",
+   "ic": "🌌",
+   "ts": "Dia 8 · 00:29"
+  },
+  {
+   "type": "vida",
+   "text": "João descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 8 · 00:21"
+  },
+  {
+   "type": "mundo",
+   "text": "Alvorada do Dia 8. Mercado reabastecido, galinhas puseram ovos.",
+   "ic": "☀",
+   "ts": "Dia 8 · 00:00"
+  },
+  {
+   "type": "vida",
+   "text": "João descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 7 · 23:44"
+  },
+  {
+   "type": "vida",
+   "text": "João descansou e saiu revigorado.",
+   "ic": "💤",
+   "ts": "Dia 7 · 23:05"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 22:12"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 21:23"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 18:39"
+  },
+  {
+   "type": "pesca",
+   "text": "Ícaro pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 18:35"
+  },
+  {
+   "type": "economia",
+   "text": "João trabalhou no Estaleiro Aurora (+14✦).",
+   "ic": "⚓",
+   "ts": "Dia 7 · 17:23"
+  },
+  {
+   "type": "coleta",
+   "text": "Maria coletou 3× Madeira.",
+   "ic": "🪵",
+   "ts": "Dia 7 · 17:09"
+  },
+  {
+   "type": "colheita",
+   "text": "Ícaro colheu 3× Trigo.",
+   "ic": "🌾",
+   "ts": "Dia 7 · 16:55"
+  },
+  {
+   "type": "descoberta",
+   "text": "Maria revelou a área \"Faixa de Areia & Coqueiros\" em Praia dos Corais.",
+   "ic": "🧭",
+   "ts": "Dia 7 · 16:53"
+  },
+  {
+   "type": "economia",
+   "text": "João trabalhou no Estaleiro Aurora (+14✦).",
+   "ic": "⚓",
+   "ts": "Dia 7 · 16:23"
+  },
+  {
+   "type": "cultivo",
+   "text": "Trigo de Ícaro está pronto!",
+   "ic": "🌾",
+   "ts": "Dia 7 · 15:28"
+  },
+  {
+   "type": "vida",
+   "text": "Ícaro comeu Dourado.",
+   "ic": "🐠",
+   "ts": "Dia 7 · 15:25"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 15:13"
+  },
+  {
+   "type": "cultivo",
+   "text": "Abóbora de Elara está pronto!",
+   "ic": "🎃",
+   "ts": "Dia 7 · 14:58"
+  },
+  {
+   "type": "pesca",
+   "text": "Ícaro pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 14:30"
+  },
+  {
+   "type": "perigo",
+   "text": "O Lobo das Sombras rosnou para Maria, que recuou.",
+   "ic": "wolf",
+   "ts": "Dia 7 · 14:02"
+  },
+  {
+   "type": "pesca",
+   "text": "Lara pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 13:36"
+  },
+  {
+   "type": "cultivo",
+   "text": "Ícaro regou Trigo.",
+   "ic": "💧",
+   "ts": "Dia 7 · 12:51"
+  },
+  {
+   "type": "perigo",
+   "text": "O Lobo das Sombras rosnou para Maria, que recuou.",
+   "ic": "wolf",
+   "ts": "Dia 7 · 12:25"
+  },
+  {
+   "type": "vida",
+   "text": "João comeu Dourado.",
+   "ic": "🐠",
+   "ts": "Dia 7 · 12:00"
+  },
+  {
+   "type": "cultivo",
+   "text": "Elara regou Abóbora.",
+   "ic": "💧",
+   "ts": "Dia 7 · 11:58"
+  },
+  {
+   "type": "vida",
+   "text": "Lara comeu Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 11:57"
+  },
+  {
+   "type": "vida",
+   "text": "Ícaro comeu Dourado.",
+   "ic": "🐠",
+   "ts": "Dia 7 · 11:21"
+  },
+  {
+   "type": "pesca",
+   "text": "Maria pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 11:15"
+  },
+  {
+   "type": "economia",
+   "text": "João trabalhou no Estaleiro Aurora (+14✦).",
+   "ic": "⚓",
+   "ts": "Dia 7 · 11:04"
+  },
+  {
+   "type": "missao",
+   "text": "Descoberta em \"Caverna dos Mortos\": Cristais instáveis na galeria sul dobram o cansaço sem iluminação contínua.",
+   "ic": "🔎",
+   "ts": "Dia 7 · 10:50"
+  },
+  {
+   "type": "pesca",
+   "text": "Ícaro pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 10:26"
+  },
+  {
+   "type": "economia",
+   "text": "Maria vendeu 6× Trigo, 1× Peixe-prata, 1× Leite.",
+   "ic": "🪙",
+   "ts": "Dia 7 · 10:02"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 09:55"
+  },
+  {
+   "type": "coleta",
+   "text": "Elara recolheu 3 ovos.",
+   "ic": "🥚",
+   "ts": "Dia 7 · 09:24"
+  },
+  {
+   "type": "economia",
+   "text": "Ícaro vendeu 15× Trigo.",
+   "ic": "🪙",
+   "ts": "Dia 7 · 09:12"
+  },
+  {
+   "type": "coleta",
+   "text": "Maria ordenhou Malhada.",
+   "ic": "🥛",
+   "ts": "Dia 7 · 08:45"
+  },
+  {
+   "type": "perigo",
+   "text": "O Lobo das Sombras rosnou para Elara, que recuou.",
+   "ic": "wolf",
+   "ts": "Dia 7 · 08:38"
+  },
+  {
+   "type": "cultivo",
+   "text": "Elara regou Abóbora.",
+   "ic": "💧",
+   "ts": "Dia 7 · 07:54"
+  },
+  {
+   "type": "cultivo",
+   "text": "Ícaro regou Trigo.",
+   "ic": "💧",
+   "ts": "Dia 7 · 07:51"
+  },
+  {
+   "type": "pesca",
+   "text": "João pescou 1× Dourado.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 07:43"
+  },
+  {
+   "type": "pesca",
+   "text": "Maria pescou 1× Peixe-prata.",
+   "ic": "🐟",
+   "ts": "Dia 7 · 07:38"
+  },
+  {
+   "type": "perigo",
+   "text": "O Lobo das Sombras rosnou para Elara, que recuou.",
+   "ic": "wolf",
+   "ts": "Dia 7 · 07:19"
+  }
+ ],
+ "missions": {
+  "lastEvalMin": 11378.710299991499,
+  "counter": 4,
+  "list": [
+   {
+    "id": "m_caverna",
+    "title": "Caverna dos Mortos",
+    "type": "sobrevivencia",
+    "region": "caverna",
+    "targetDays": 3,
+    "rewardCoins": 500,
+    "rewardArtifact": "Relíquia da Aurora",
+    "risk": "Alto",
+    "reqs": {
+     "lanterna": true,
+     "food": 2,
+     "minEnergy": 55,
+     "minSaude": 60
+    },
+    "known": [
+     "Duração: 3 dias na Caverna Cristal",
+     "Recompensa: 500✦ + Relíquia da Aurora",
+     "Requer Lanterna equipada e 2+ alimentos"
+    ],
+    "clues": [
+     {
+      "at": 0.35,
+      "text": "Cristais instáveis na galeria sul dobram o cansaço sem iluminação contínua."
+     },
+     {
+      "at": 0.75,
+      "text": "Câmara selada aberta: inscrições antigas ligam o Lobo das Sombras à guarda do subsolo."
+     }
+    ],
+    "discovered": [
+     "Cristais instáveis na galeria sul dobram o cansaço sem iluminação contínua.",
+     "Câmara selada aberta: inscrições antigas ligam o Lobo das Sombras à guarda do subsolo."
+    ],
+    "status": "ativa",
+    "assignee": "joao",
+    "elapsedMin": 3676.992000000739,
+    "startedDay": 6,
+    "completedDay": 0,
+    "evals": {
+     "icaro": {
+      "decision": "ocupada",
+      "reason": "Expedição em curso por João",
+      "score": 0
+     },
+     "elara": {
+      "decision": "ocupada",
+      "reason": "Expedição em curso por João",
+      "score": 0
+     },
+     "lara": {
+      "decision": "ocupada",
+      "reason": "Expedição em curso por João",
+      "score": 0
+     },
+     "maria": {
+      "decision": "ocupada",
+      "reason": "Expedição em curso por João",
+      "score": 0
+     },
+     "joao": {
+      "decision": "aceita",
+      "reason": "Em expedição (83%)",
+      "score": 100
+     }
+    }
+   },
+   {
+    "id": "m_praia",
+    "title": "O Assassinato na Praia",
+    "type": "investigacao",
+    "region": "praia",
+    "targetDays": 2,
+    "rewardCoins": 320,
+    "rewardArtifact": "Dossiê da Maré",
+    "risk": "Médio",
+    "reqs": {
+     "food": 1,
+     "minEnergy": 45,
+     "minSaude": 50
+    },
+    "known": [
+     "Vestígios recentes na Praia dos Corais",
+     "Recompensa: 320✦ + Dossiê da Maré",
+     "Investigação exige coleta de pistas e depoimentos"
+    ],
+    "clues": [
+     {
+      "at": 0.35,
+      "text": "Pista 1: concha partida e pegadas pesadas perto do recife durante a maré baixa."
+     },
+     {
+      "at": 0.75,
+      "text": "Verdade consistente: nenhum habitante da vila teve culpa — um contrabandista fugiu de barco."
+     }
+    ],
+    "discovered": [
+     "Pista 1: concha partida e pegadas pesadas perto do recife durante a maré baixa.",
+     "Verdade consistente: nenhum habitante da vila teve culpa — um contrabandista fugiu de barco."
+    ],
+    "status": "concluida",
+    "assignee": "elara",
+    "elapsedMin": 2880.14160000058,
+    "startedDay": 4,
+    "completedDay": 6,
+    "evals": {
+     "icaro": {
+      "decision": "adiada",
+      "reason": "Concluída por Elara",
+      "score": 100
+     },
+     "elara": {
+      "decision": "aceita",
+      "reason": "Concluiu no Dia 6",
+      "score": 100
+     },
+     "lara": {
+      "decision": "adiada",
+      "reason": "Concluída por Elara",
+      "score": 100
+     },
+     "maria": {
+      "decision": "adiada",
+      "reason": "Concluída por Elara",
+      "score": 100
+     },
+     "joao": {
+      "decision": "adiada",
+      "reason": "Concluída por Elara",
+      "score": 100
+     }
+    }
+   },
+   {
+    "id": "m_bosque",
+    "title": "Sobrevivência na Floresta",
+    "type": "sobrevivencia",
+    "region": "bosque",
+    "targetDays": 3,
+    "rewardCoins": 280,
+    "rewardArtifact": "Essência do Bosque",
+    "risk": "Médio",
+    "reqs": {
+     "food": 3,
+     "item": "madeira",
+     "itemQty": 2,
+     "minEnergy": 55,
+     "minSaude": 65
+    },
+    "known": [
+     "Permanência de 3 dias no Bosque Antigo",
+     "Recompensa: 280✦ + Essência do Bosque",
+     "Requer 3 alimentos e 2× Madeira para abrigo"
+    ],
+    "clues": [
+     {
+      "at": 0.35,
+      "text": "Queda brusca de temperatura à noite exige fogueira firme enquanto o Lobo ronda ao norte."
+     },
+     {
+      "at": 0.75,
+      "text": "Cogumelos raros preservados sustentaram a equipe até o terceiro amanhecer."
+     }
+    ],
+    "discovered": [],
+    "status": "ativa",
+    "assignee": "maria",
+    "elapsedMin": 779.2181999999569,
+    "startedDay": 8,
+    "completedDay": 0,
+    "evals": {
+     "icaro": {
+      "decision": "ocupada",
+      "reason": "Expedição em curso por Maria",
+      "score": 0
+     },
+     "elara": {
+      "decision": "ocupada",
+      "reason": "Expedição em curso por Maria",
+      "score": 0
+     },
+     "lara": {
+      "decision": "ocupada",
+      "reason": "Expedição em curso por Maria",
+      "score": 0
+     },
+     "maria": {
+      "decision": "aceita",
+      "reason": "Em expedição (16%)",
+      "score": 100
+     },
+     "joao": {
+      "decision": "ocupada",
+      "reason": "Expedição em curso por Maria",
+      "score": 0
+     }
+    }
+   },
+   {
+    "id": "m_artefato",
+    "title": "Busca por um Artefato",
+    "type": "exploracao",
+    "region": "cachoeira",
+    "targetDays": 2,
+    "rewardCoins": 420,
+    "rewardArtifact": "Pedra do Véu",
+    "risk": "Alto",
+    "reqs": {
+     "item": "ferro",
+     "itemQty": 1,
+     "food": 2,
+     "minEnergy": 60,
+     "minSaude": 55
+    },
+    "known": [
+     "Runas antigas atrás da Cachoeira do Véu",
+     "Recompensa: 420✦ + Pedra do Véu",
+     "Requer 1× Ferro e provisões de viagem"
+    ],
+    "clues": [
+     {
+      "at": 0.35,
+      "text": "Passagem escorregadia atrás da queda d'água revela símbolos iguais aos da caverna."
+     },
+     {
+      "at": 0.75,
+      "text": "Pedra do Véu recuperada: mapa estelar aponta para o coração da Ilha Aurora."
+     }
+    ],
+    "discovered": [],
+    "status": "disponivel",
+    "assignee": null,
+    "elapsedMin": 0,
+    "startedDay": 0,
+    "completedDay": 0,
+    "evals": {
+     "icaro": {
+      "decision": "adiada",
+      "reason": "Falta 1× Ferro",
+      "score": 57
+     },
+     "elara": {
+      "decision": "adiada",
+      "reason": "Falta 1× Ferro",
+      "score": 57
+     },
+     "lara": {
+      "decision": "adiada",
+      "reason": "Falta 1× Ferro",
+      "score": 57
+     },
+     "maria": {
+      "decision": "ocupada",
+      "reason": "Já está na missão \"Sobrevivência na Floresta\"",
+      "score": 20
+     },
+     "joao": {
+      "decision": "ocupada",
+      "reason": "Já está na missão \"Caverna dos Mortos\"",
+      "score": 20
+     }
+    }
+   }
+  ]
+ },
+ "savedAt": 1796254179225,
+ "_grow": 22.740299999999717,
+ "_resp": 4.635799999999981
+}
