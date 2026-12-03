@@ -274,3 +274,8 @@ A Ilha Aurora opera de forma distribuída entre a constelação de dispositivos 
 
 - Salvo documento completo em `TRANSFERENCIA-ILHA-20261203.md` e atualizado `CHECKPOINT_SISTEMA.md`.
 - Visualizador `:8890` (`servir-visualizador.js` -> `index-ilha-corrigido.html`): `three.js` local (`assets/three/`), `ilha-aurora-demo-dia8.json` atualizado e renderização direta via `renderer.render(...)` (sem `EffectComposer`).
+
+
+## Atualização Final 02/12/2026 (Noite) — Visualizador v6 (r128) Completo
+- `index-ilha-v6.html` (304.442 B) completado a partir de `Downloads\Qwen_html_20261202_kag64ckgt.html` e validado via `node:vm`.
+- Backup do r168 salvo em `index-ilha-corrigido.html.bak-r168`; `index-ilha-corrigido.html` atualizado com o `v6` para servir em `:8890`.

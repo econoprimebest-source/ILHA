@@ -112,3 +112,10 @@ Projeto **Ícaro/Ovo**: companheiros de IA que aprendem **relacionalmente** (inf
 ## 11. O que NÃO fazer
 
 Não `git add .`; não tocar Galaxy A03; não rodar `adaptador-formato-demo.js`; não sobrescrever o HTML original da Downloads; não criar visualizador novo; não reiniciar Ilha/serviços sem autorização; não rodar `rodada-autonoma.js` no PC sem cuidado (risco de reboot por GPU); não usar `u0_a260` no Z Fold (é `u0_a346`).
+
+
+---
+### Atualização Final 02/12/2026 (Noite) — Visualizador v6 (r128)
+- `index-ilha-v6.html` (304.442 B) completado a partir de `Downloads\Qwen_html_20261202_kag64ckgt.html` (que estava cortado em `tipAt`) e validado com `node:vm` (0 erros de sintaxe).
+- `index-ilha-corrigido.html` atualizado com o `v6` para o servidor `:8890` (backup r168 em `index-ilha-corrigido.html.bak-r168`, não commitado).
+- Pendência para amanhã: testar `Ctrl+Shift+R` em `http://localhost:8890/` e validar o visual `v6` em tela.

@@ -137,3 +137,10 @@ A pedido do usuário, foram criados 3 modelos experimentais independentes para t
 
 - **Transferência registrada:** `TRANSFERENCIA-ILHA-20261203.md` salvo na raiz de `C:\Users\Rafael\ilha\` e espelhado na Bíblia e Manual em `C:\Users\Rafael\Desktop\OVO\`.
 - **Sessão atual:** `index-ilha-corrigido.html` ajustado para `renderer.render(W.regions[W.active].scene, CAM.cam)` direto (bypass `EffectComposer`), `ilha-aurora-demo-dia8.json` atualizado de `Downloads\ilha-aurora-demo-dia8 (1).json`, `servir-visualizador.js` rodando na `:8890`.
+
+
+## Checkpoint Final 02/12/2026 (Noite) — Visualizador v6 (r128)
+- **Criado e validado:** `index-ilha-v6.html` (304.442 B, 2 `<script>` validados com `node:vm`).
+- **Backup:** `index-ilha-corrigido.html.bak-r168` (r168).
+- **Ativo em `:8890`:** `index-ilha-corrigido.html` atualizado com a versão `v6` (r128, 6 regiões, navio, mergulho, missões, visão GTA).
+- **Próximo passo amanhã:** validar visualmente no navegador (`Ctrl+Shift+R` em `http://localhost:8890/`) e continuar integração com o ecossistema / Z Fold 2.
